@@ -20,7 +20,7 @@ tools/publish.sh --dry-run          # rebuild everything, publish nothing
 tools/publish.sh "Add a new piece"  # rebuild, commit and push, and upload the public copy if one is set up
 ```
 
-`publish.sh` rebuilds the pages in this repo (the GitHub copy, hidden from search engines). If `tools/public.local.json` exists on the computer (it is not in git), it also builds a public copy for another domain into `tools/build-public/site`, with that domain's addresses and an email link instead of GitHub, and uploads it to Cloudflare Pages with `wrangler` (needs Node.js and a one-time `npx wrangler login`).
+`publish.sh` rebuilds the pages in this repo (the GitHub copy, hidden from search engines). If `tools/public.local.json` exists on the computer (it is not in git), it also builds a public copy for another domain into `tools/build-public/site`, with that domain's addresses and an email link instead of GitHub, and uploads it to Cloudflare with `wrangler` (needs Node.js and a one-time `npx wrangler login`).
 
 ## Adding a piece
 

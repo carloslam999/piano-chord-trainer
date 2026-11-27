@@ -38,8 +38,17 @@ if git diff --cached --quiet; then echo "   no changes to commit"; else git comm
 git push -q && echo "   pushed"
 
 if [ -f "$CFG" ]; then
-  echo "== Publishing the public copy to Cloudflare Pages"
-  PROJECT="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["cloudflareProject"])' "$CFG")"
-  npx --yes wrangler@4 pages deploy "$TOOLS/build-public/site" --project-name "$PROJECT" --branch main --commit-dirty=true
+  echo "== Publishing the public copy to Cloudflare (static site on Workers, with its own domain)"
+  python3 - "$CFG" "$TOOLS/build-public" <<'PY'
+import json, sys, datetime
+from urllib.parse import urlparse
+cfg, out = json.load(open(sys.argv[1])), sys.argv[2]
+host = urlparse(cfg['site']).hostname
+json.dump({'name': cfg['cloudflareProject'], 'compatibility_date': '2026-11-01',
+           'assets': {'directory': out + '/site', 'html_handling': 'auto-trailing-slash'},
+           'routes': [{'pattern': host, 'custom_domain': True}, {'pattern': 'www.' + host, 'custom_domain': True}]},
+          open(out + '/wrangler.json', 'w'), indent=2)
+PY
+  npx --yes wrangler@4 deploy --config "$TOOLS/build-public/wrangler.json"
 fi
 echo "== Done"
