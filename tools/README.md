@@ -11,14 +11,16 @@ These scripts turned the Mutopia LilyPond scores into the song files in `songs/`
 - `make_preview.py`: draws `assets/preview.png`, the image shown when a link is shared (needs Pillow).
 - `src/`: the original Mutopia scores and the parsed note data.
 
-## Re-running
+## Re-running and publishing
 
-From this folder, with `<work>` set to a scratch folder laid out as `build_site.py` expects (`base/`, `noc/notes.json`, `preview.png`):
+Everything the build needs is in this folder: `base/` (the frozen first pages), `src/` (scores and parsed notes) and `src/imported/` (the output of `import_midi.py` for each imported piece, with a few hand-fixed chord spellings, so don't re-import an existing piece unless you mean to change it).
 
 ```bash
-python3 parse_cdl.py src/clair.ly src/clair-notes.json
-python3 build_site.py <work> <output-folder>
+tools/publish.sh --dry-run          # rebuild everything, publish nothing
+tools/publish.sh "Add a new piece"  # rebuild, commit and push, and upload the public copy if one is set up
 ```
+
+`publish.sh` rebuilds the pages in this repo (the GitHub copy, hidden from search engines). If `tools/public.local.json` exists on the computer (it is not in git), it also builds a public copy for another domain into `tools/build-public/site`, with that domain's addresses and an email link instead of GitHub, and uploads it to Cloudflare Pages with `wrangler` (needs Node.js and a one-time `npx wrangler login`).
 
 ## Adding a piece
 

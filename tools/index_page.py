@@ -195,7 +195,7 @@ footer a { color: var(--cobalt); font-weight: 600; }
 
   <footer>
     <span>Scores from public-domain editions typeset by the Mutopia Project. Each piece credits its sources. Sound is a synthesised piano in your browser.</span>
-    <span>Want another piece? <a href="''' + ISSUES + '''" target="_blank" rel="noopener">Suggest it on GitHub</a></span>
+    <span>Want another piece? <a href="''' + ISSUES + '''" target="_blank" rel="noopener">''' + FB_SUGGEST + '''</a></span>
   </footer>
 </div>
 

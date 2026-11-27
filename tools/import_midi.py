@@ -262,7 +262,7 @@ def main():
     kev = []
     for tk, s, m_ in sorted(meta['key']):
         k = (s, bool(m_))
-        if not kev: k = key
+        if not kev or (kov and s == sf): k = (s, kov == 'minor') if kov else key   # the override covers repeated copies of the same signature
         if not kev or kev[-1][1] != k: kev.append((q(tk), k))
     if not kev: kev = [(0, key)]
     key_at = lambda t: [k for kt, k in kev if kt <= t + 1e-6][-1]

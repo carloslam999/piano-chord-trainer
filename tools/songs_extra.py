@@ -38,7 +38,7 @@ js = js.replace("st.style.flex = '3 1 0';", "st.style.flex = BL + ' 1 0';")
 assert '% 3' not in js and "'3 1 0'" not in js, 'leftover 3-eighth assumption'
 
 # ---------- imported pieces ----------
-IMP = f'{SP}/imported'
+IMP = f'{SP}/src/imported'
 GLOSSARY = '''<dt>C</dt><dd>A plain letter is a major chord: root, major third, fifth (C – E – G).</dd>
         <dt>Am</dt><dd>“m” is a minor chord: the middle note is a half step lower (A – C – E).</dd>
         <dt>G7</dt><dd>A dominant seventh: major chord plus a minor seventh. It wants to resolve, usually down a fifth (G7 → C).</dd>
@@ -207,7 +207,7 @@ PIECES = [
 for P in PIECES:
     src = P.get('src', P['id'])
     imp = json.load(open(f'{IMP}/{src}.json'))
-    ly = open(f'{SP}/scores/{src}.ly', encoding='utf-8', errors='replace').read()
+    ly = open(f'{SP}/src/new/{src}.ly', encoding='utf-8', errors='replace').read()
     hdr = lambda k: (re.search(k + r'\s*=\s*"([^"]*)"', ly) or [None, ''])[1]
     lic = hdr('license') or hdr('copyright') or 'Public Domain'
     D = imp['data']; CH = imp['chords']

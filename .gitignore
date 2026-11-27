@@ -1,0 +1,4 @@
+# settings and build output for the public copy stay on this computer
+tools/public.local.json
+tools/build-public/
+.DS_Store

@@ -2,9 +2,13 @@
 and single-file standalone pages.   usage: build_site.py <scratchpad> <outdir>"""
 import json, re, sys, os
 SP, OUT = sys.argv[1], sys.argv[2]
+# Optional 3rd argument: a JSON settings file for a public copy on its own domain, e.g.
+#   {"site": "https://example.com/", "email": "hello@example.com"}
+# Without it, this builds the GitHub copy, which is hidden from search engines.
+PUBLIC = json.load(open(sys.argv[3])) if len(sys.argv) > 3 else None
 clair = open(f'{SP}/base/clair.html').read()
 noc = open(f'{SP}/base/noc.html').read()
-noc_notes = json.load(open(f'{SP}/noc/notes.json'))
+noc_notes = json.load(open(f'{SP}/src/nocturne-notes.json'))
 
 def grab(pat, text, flags=re.S):
     m = re.search(pat, text, flags); assert m, pat[:50]
@@ -135,14 +139,20 @@ exec(open(f'{SP}/songs_extra.py').read())
 
 def song_js(s):
     meta = dict(id=s['id'], title=s['title'], eyebrow=s['texts']['eyebrow'], titleHtml=s['texts']['title'], metaHtml=s['texts']['meta'],
-                practiceHtml=s['texts']['practice'], glossaryHtml=s['texts']['glossary'], creditsHtml=s['texts']['credits'] + f' <br>Spotted a wrong chord or want another piece? <a href="{ISSUES}" target="_blank" rel="noopener">Tell me on GitHub</a>.',
+                practiceHtml=s['texts']['practice'], glossaryHtml=s['texts']['glossary'], creditsHtml=s['texts']['credits'] + f' <br>Spotted a wrong chord or want another piece? <a href="{ISSUES}" target="_blank" rel="noopener">{FB_TELL}</a>.',
                 countText=s['countText'], leftHand=s['leftHand'], defaultStyle=s['defaultStyle'], data=s['data'])
     return 'window.SONG = Object.assign(' + json.dumps(meta, ensure_ascii=False, separators=(',', ':')) + ', { chords: ' + s['chords'] + ', sections: ' + s['sections'] + ' });\n'
 
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Instrument+Sans:wght@400;500;600&family=Noto+Music&display=swap">'
 SITE = 'https://carloslam999.github.io/piano-chord-trainer/'
 ISSUES = 'https://github.com/carloslam999/piano-chord-trainer/issues/new'
+FB_TELL, FB_SUGGEST, ROBOTS = 'Tell me on GitHub', 'Suggest it on GitHub', '<meta name="robots" content="noindex">\n'
+if PUBLIC:
+    SITE = PUBLIC['site']
+    ISSUES = 'mailto:' + PUBLIC['email'] + '?subject=Piano%20Chord%20Trainer'
+    FB_TELL, FB_SUGGEST, ROBOTS = 'Email me', 'Email me your pick', ''
 def share_tags(title, desc, path):
+    if PUBLIC: path = path[:-5] if path.endswith('.html') else path
     return (f'<link rel="canonical" href="{SITE}{path}">\n<meta property="og:type" content="website">\n'
             f'<meta property="og:site_name" content="Piano Chord Trainer">\n<meta property="og:title" content="{title}">\n'
             f'<meta property="og:description" content="{desc}">\n<meta property="og:url" content="{SITE}{path}">\n'
@@ -151,10 +161,11 @@ def share_tags(title, desc, path):
             f'<meta name="theme-color" content="#0E0F1E">\n')
 GOAT = '<script data-goatcounter="https://pianochord.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n'
 def page_head(title, desc, path=''):
-    return f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n<title>{title}</title>\n<meta name="description" content="{desc}">\n' + share_tags(title, desc, path) + f'{FONTS}\n' + GOAT
+    return f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n<title>{title}</title>\n<meta name="description" content="{desc}">\n' + ROBOTS + f'' + share_tags(title, desc, path) + f'{FONTS}\n' + GOAT
 
 os.makedirs(f'{OUT}/site/assets', exist_ok=True); os.makedirs(f'{OUT}/site/songs', exist_ok=True)
-import shutil; shutil.copy(f'{SP}/preview.png', f'{OUT}/site/assets/preview.png')
+import shutil, os
+if not os.path.exists(f'{OUT}/site/assets/preview.png'): shutil.copy(f'{SP}/../assets/preview.png', f'{OUT}/site/assets/preview.png')
 open(f'{OUT}/site/assets/trainer.css', 'w').write(css.strip() + '\n')
 open(f'{OUT}/site/assets/trainer.js', 'w').write(js.strip() + '\n')
 BACK = '<a class="back" href="./">← All songs</a>'
@@ -172,3 +183,10 @@ for s in SONGS:
 # ---------------- library page ----------------
 exec(open(f'{SP}/index_page.py').read())
 print('built', [s['id'] for s in SONGS], {f: os.path.getsize(f'{OUT}/site/{f}') for f in ['index.html', 'assets/trainer.js', 'assets/trainer.css', 'songs/nocturne-op9-no2.js', 'songs/clair-de-lune.js']})
+
+# ---------------- public copy only: robots.txt and sitemap.xml for search engines ----------------
+if PUBLIC:
+    urls = [SITE] + [SITE + s['file'][:-5] for s in SONGS]
+    open(f'{OUT}/site/robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n')
+    open(f'{OUT}/site/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
