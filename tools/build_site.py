@@ -160,6 +160,7 @@ def share_tags(title, desc, path):
             f'<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n'
             f'<meta name="theme-color" content="#0E0F1E">\n')
 GOAT = '<script data-goatcounter="https://pianochord.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n'
+if PUBLIC: GOAT = ''   # the public copy uses its host's own stats (e.g. Cloudflare Web Analytics), so the two sites share no counter
 def page_head(title, desc, path=''):
     return f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n<title>{title}</title>\n<meta name="description" content="{desc}">\n' + ROBOTS + f'' + share_tags(title, desc, path) + f'{FONTS}\n' + GOAT
 
