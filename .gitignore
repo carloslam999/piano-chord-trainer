@@ -2,3 +2,4 @@
 tools/public.local.json
 tools/build-public/
 .DS_Store
+.wrangler/

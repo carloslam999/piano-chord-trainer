@@ -33,7 +33,9 @@ if [ $DRY = 1 ]; then echo "== Dry run: nothing published. Public copy is in too
 
 echo "== Publishing the GitHub copy"
 cd "$REPO"
+rm -rf "$REPO/.wrangler"
 git add -A
+if git diff --cached --name-only | grep -qiE "wrangler|public\.local"; then echo "!! Cloudflare settings were about to be committed; stopping"; exit 1; fi
 if git diff --cached --quiet; then echo "   no changes to commit"; else git commit -q -m "$MSG"; fi
 git push -q && echo "   pushed"
 
@@ -49,6 +51,8 @@ json.dump({'name': cfg['cloudflareProject'], 'compatibility_date': '2026-11-01',
            'routes': [{'pattern': host, 'custom_domain': True}, {'pattern': 'www.' + host, 'custom_domain': True}]},
           open(out + '/wrangler.json', 'w'), indent=2)
 PY
-  npx --yes wrangler@4 deploy --config "$TOOLS/build-public/wrangler.json"
+  # run from the ignored build folder so the tool's own cache (which names the account) never lands in the repo
+  (cd "$TOOLS/build-public" && npx --yes wrangler@4 deploy --config wrangler.json)
+  rm -rf "$REPO/.wrangler"
 fi
 echo "== Done"
