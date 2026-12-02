@@ -7,7 +7,7 @@
 #         tools/publish.sh --dry-run      (build both copies, publish nothing)
 #
 # tools/public.local.json (not in git):
-#   {"site": "https://example.com/", "email": "hello@example.com", "cloudflareProject": "my-project"}
+#   {"site": "https://example.com/", "email": "hello@example.com", "cloudflareProject": "my-project", "cfBeaconToken": "optional Web Analytics token"}
 set -euo pipefail
 
 TOOLS="$(cd "$(dirname "$0")" && pwd)"
