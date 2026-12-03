@@ -204,6 +204,17 @@ PIECES = [
                '<b>From bar 10 the tune moves up to F♯</b>, with a spooky D augmented chord (D+) in between.',
                '<b>Start slowly and speed up</b> each time you play it, just like the piece does.']),
 ]
+# Newer pieces live one per file in tools/pieces/<id>.json, with the same keys as the entries above,
+# plus "fact" (the fun fact) and optionally "src" (the file name in src/new and src/imported, if it differs from the id).
+# ONLY_PIECES=id1,id2 limits which of those files are built (handy while working on a few pieces).
+import glob as _glob, os as _os
+_only = set(filter(None, _os.environ.get('ONLY_PIECES', '').split(',')))
+for _f in sorted(_glob.glob(f'{SP}/pieces/*.json')):
+    _P = json.load(open(_f, encoding='utf-8'))
+    assert _P['id'] == _os.path.basename(_f)[:-5], ('file name and id differ', _f)
+    if not _only or _P['id'] in _only:
+        _P['symmap'] = {k: tuple(v) for k, v in _P.get('symmap', {}).items()}
+        PIECES.append(_P)
 for P in PIECES:
     src = P.get('src', P['id'])
     imp = json.load(open(f'{IMP}/{src}.json'))

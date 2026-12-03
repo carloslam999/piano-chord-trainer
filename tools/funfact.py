@@ -24,6 +24,8 @@ FACTS = {
     'chopin-waltz-b-minor': 'Chopin asked for his unpublished music to be destroyed after his death. His friend Julian Fontana published it anyway, including this waltz, in 1855.',
     'mountain-king': 'Grieg wrote it for Ibsen’s play Peer Gynt, and he was not a fan. In an 1874 letter he said he could not bear to listen to it because it reeked of “cow pies”, Norwegian nationalism and trollish self-satisfaction.',
 }
+for s in SONGS:   # pieces in tools/pieces/*.json carry their own fact
+    if isinstance(s.get('lib'), dict) and s['lib'].get('fact'): FACTS.setdefault(s['id'], s['lib']['fact'])
 for s in SONGS:
     assert s['id'] in FACTS, ('no fun fact for', s['id'])
     s['data']['fact'] = FACTS[s['id']]
