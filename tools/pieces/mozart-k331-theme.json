@@ -1,0 +1,87 @@
+{
+  "id": "mozart-k331-theme",
+  "title": "Sonata in A major, K. 331: Theme",
+  "titleHtml": "Sonata in A major, K. 331: <em>Theme</em>",
+  "composer": "Wolfgang Amadeus Mozart",
+  "eyebrow": "Wolfgang Amadeus Mozart · Sonata No. 11, K. 331, 1st movement theme, c. 1783",
+  "tempo": "Andante grazioso",
+  "difficulty": 2,
+  "era": "Classical",
+  "mood": "Calm",
+  "minutes": 2,
+  "defaultStyle": "orig",
+  "leftHandName": "Mozart's left hand",
+  "repeatsOut": true,
+  "startTempo": 80,
+  "blurb": "A graceful, lilting tune in 6/8 that Mozart then turns into six variations. Almost all of it is A and E7, so the chords are easy to learn.",
+  "symmap": {
+    "F♯m7": [
+      "F♯m",
+      "vi"
+    ],
+    "F♯m7/A": [
+      "A",
+      "I"
+    ],
+    "E7/G♯": [
+      "E7/G♯",
+      "V⁶₅"
+    ],
+    "E/G♯": [
+      "E/G♯",
+      "V⁶"
+    ],
+    "A/E": [
+      "A/E",
+      "I⁶₄"
+    ],
+    "D/A": [
+      "D/A",
+      "IV⁶₄"
+    ]
+  },
+  "addChords": {
+    "F♯m": [
+      "F♯",
+      "A",
+      "C♯"
+    ]
+  },
+  "tips": [
+    "<b>Two chords do most of the work:</b> A and E7, with F♯m in bars 3 and 7. The left hand rocks gently between them.",
+    "<b>The theme has two halves, each played twice.</b> Bars 1 to 8 are the first half, repeated in bars 9 to 16. The second half (bars 17 to 26) repeats in bars 27 to 36.",
+    "<b>Bars 17 and 18 add D major</b> over an A in the bass, a soft new colour before the opening tune comes back in bar 21.",
+    "<b>Feel two slow beats per bar,</b> each three eighth notes long. Keep the dotted rhythm at the start light and singing."
+  ],
+  "fact": "Unusually, this sonata does not start with a fast movement. It opens with this gentle theme and six variations, and ends with the famous Rondo alla Turca.",
+  "barChords": {
+    "20": [
+      [
+        "A",
+        "I",
+        0,
+        3
+      ],
+      [
+        "E",
+        "V",
+        3,
+        3
+      ]
+    ],
+    "30": [
+      [
+        "A",
+        "I",
+        0,
+        3
+      ],
+      [
+        "E",
+        "V",
+        3,
+        3
+      ]
+    ]
+  }
+}

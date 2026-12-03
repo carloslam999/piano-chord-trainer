@@ -1,0 +1,86 @@
+{
+ "id": "schubert-moment-musical-3",
+ "title": "Moment Musical No. 3 in F minor",
+ "titleHtml": "Moment Musical No. 3 in <em>F minor</em>",
+ "composer": "Franz Schubert",
+ "eyebrow": "Franz Schubert · Six Moments Musicaux, D. 780 (Op. 94) No. 3, 1823",
+ "tempo": "Allegro moderato",
+ "difficulty": 2,
+ "era": "Romantic",
+ "mood": "Playful",
+ "minutes": 2,
+ "defaultStyle": "orig",
+ "leftHandName": "Schubert's left hand",
+ "repeatsOut": false,
+ "startTempo": 105,
+ "blurb": "A short, dancing tune in F minor over a steady “oom-pah” left hand. Fm, B♭m, C7 and A♭ carry most of it, and it ends with a smile in F major.",
+ "tips": [
+  "<b>Bars 1 and 2 are the left hand alone:</b> F, then the F minor chord, like a little drum. Keep this bounce going under the whole piece.",
+  "<b>The tune starts in bar 3</b> and is played twice (bars 3 to 18). Its chords are Fm, D♭, B♭m and C7.",
+  "<b>Bars 19 to 50 move to A♭ major</b>, mostly A♭ and E♭7. Then the F minor tune comes back in bar 51.",
+  "<b>Bars 59 to 64 add tense diminished chords</b> (E°7 and B°7). From bar 65 the music turns to F major and fades away."
+ ],
+ "symmap": {
+  "F7/C": [
+   "F7/C",
+   "V⁷/iv"
+  ],
+  "E♭7": [
+   "E♭7",
+   "V⁷/III"
+  ],
+  "C°7/A": [
+   "A°7",
+   "vii°⁷/iv"
+  ],
+  "B♭°7": [
+   "E°7/B♭",
+   "vii°⁷"
+  ],
+  "C♯°7": [
+   "E°7",
+   "vii°⁷"
+  ],
+  "F°7/C♭": [
+   "B°7",
+   "vii°⁷/V"
+  ],
+  "Fm/C": [
+   "Fm/C",
+   "i⁶₄"
+  ],
+  "A♭/E♭": [
+   "A♭/E♭",
+   "III⁶₄"
+  ],
+  "F/C": [
+   "F/C",
+   "I⁶₄"
+  ],
+  "Am/C": [
+   "C7",
+   "V⁷"
+  ]
+ },
+ "addChords": {
+  "A°7": [
+   "A",
+   "C",
+   "E♭",
+   "G♭"
+  ],
+  "E°7": [
+   "E",
+   "G",
+   "B♭",
+   "D♭"
+  ],
+  "B°7": [
+   "B",
+   "D",
+   "F",
+   "A♭"
+  ]
+ },
+ "fact": "This piece was first printed in 1823, years before the other Moments Musicaux, in a Viennese album under the title “Air russe” (Russian air)."
+}

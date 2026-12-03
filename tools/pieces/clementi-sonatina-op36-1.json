@@ -1,0 +1,123 @@
+{
+  "id": "clementi-sonatina-op36-1",
+  "title": "Sonatina in C major, Op. 36 No. 1",
+  "titleHtml": "Sonatina in <em>C major</em>",
+  "composer": "Muzio Clementi",
+  "eyebrow": "Muzio Clementi · Sonatina Op. 36 No. 1, 1st movement, 1797",
+  "tempo": "Spiritoso",
+  "difficulty": 1,
+  "era": "Classical",
+  "mood": "Playful",
+  "minutes": 2,
+  "defaultStyle": "orig",
+  "leftHandName": "Clementi's left hand",
+  "repeatsOut": false,
+  "startTempo": 170,
+  "blurb": "The classic first sonatina: a bright tune built on the C major chord, scales, and a simple left hand. Mostly C, G7, G and D7.",
+  "tips": [
+    "<b>Bars 1 to 4 spell out the chords.</b> The tune climbs up the C major chord, then answers with G7. The left hand only plays one note per chord.",
+    "<b>Bars 6 to 15 move to G major.</b> Watch for F♯ and the D7 chord that leads to G.",
+    "<b>The second half (bar 16) starts with a dark C minor colour</b> (E♭), then the opening tune comes back in bar 24.",
+    "<b>Count two half-note beats per bar.</b> Practise the scales in bars 31 to 37 slowly and evenly before speeding up."
+  ],
+  "symmap": {
+    "Cmaj7": [
+      "C",
+      "I"
+    ],
+    "F♯m7♭5/C": [
+      "D7",
+      "V⁷/V"
+    ],
+    "D7sus/G": [
+      "G",
+      "V"
+    ],
+    "G/D": [
+      "D7",
+      "V⁷/V"
+    ],
+    "Am7/G": [
+      "G",
+      "V"
+    ],
+    "D/F♯": [
+      "D/F♯",
+      "V⁶/V"
+    ],
+    "Em7/G": [
+      "G",
+      "V"
+    ],
+    "Dm7/A": [
+      "D7/A",
+      "V⁷/V"
+    ],
+    "G/B": [
+      "G/B",
+      "V⁶"
+    ],
+    "Em7/D": [
+      "D",
+      "V/V"
+    ],
+    "Dm7": [
+      "D7",
+      "V⁷/V"
+    ],
+    "B°": [
+      "G7/B",
+      "V⁶₅"
+    ],
+    "Dm7/C": [
+      "C",
+      "I"
+    ],
+    "Am7/C": [
+      "C",
+      "I"
+    ],
+    "Em7/B": [
+      "C",
+      "I"
+    ],
+    "Bm7♭5/F": [
+      "F",
+      "IV"
+    ],
+    "Cm/E♭": [
+      "Cm/E♭",
+      "i⁶"
+    ]
+  },
+  "addChords": {
+    "D7": [
+      "D",
+      "F♯",
+      "A",
+      "C"
+    ],
+    "F": [
+      "F",
+      "A",
+      "C"
+    ]
+  },
+  "fact": "In 1781 Clementi and Mozart played a piano contest in Vienna for Emperor Joseph II. It was called a draw. Mozart was not impressed and called Clementi a mere “mechanicus”.",
+  "barChords": {
+    "22": [
+      [
+        "G7/B",
+        "V⁶₅",
+        0,
+        4
+      ],
+      [
+        "Cm",
+        "i",
+        4,
+        4
+      ]
+    ]
+  }
+}

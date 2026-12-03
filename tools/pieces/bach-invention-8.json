@@ -1,0 +1,142 @@
+{
+  "id": "bach-invention-8",
+  "title": "Invention No. 8 in F major",
+  "titleHtml": "Invention No. 8 in <em>F major</em>",
+  "composer": "Johann Sebastian Bach",
+  "eyebrow": "Johann Sebastian Bach · Two-Part Invention, BWV 779, 1723",
+  "tempo": "Allegro",
+  "difficulty": 2,
+  "era": "Baroque",
+  "mood": "Playful",
+  "minutes": 1.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Bach's left hand",
+  "repeatsOut": false,
+  "startTempo": 145,
+  "blurb": "A bright, bouncy canon: the right hand leaps up an F major chord and the left hand follows one bar later. Each hand plays its own melody, and the chords show the harmony they make together.",
+  "symmap": {
+    "Dm7/F": [
+      "F",
+      "I"
+    ],
+    "F/A": [
+      "F/A",
+      "I⁶"
+    ],
+    "Dm/F": [
+      "Dm/F",
+      "vi⁶"
+    ],
+    "G7/D": [
+      "G7/D",
+      "V⁴₃/V"
+    ],
+    "Am7/G": [
+      "C/G",
+      "V⁶₄"
+    ],
+    "Dm7": [
+      "Dm",
+      "vi"
+    ],
+    "Fmaj7": [
+      "F",
+      "I"
+    ],
+    "G": [
+      "G",
+      "V/V"
+    ],
+    "Am7/C": [
+      "C",
+      "V"
+    ],
+    "C°7/E♭": [
+      "F♯°7/E♭",
+      "vii°⁷/ii"
+    ],
+    "Gm7": [
+      "Gm",
+      "ii"
+    ],
+    "E°7": [
+      "C♯°7",
+      "vii°⁷/vi"
+    ],
+    "C7/B♭": [
+      "C7/B♭",
+      "V⁴₂"
+    ],
+    "A7/G": [
+      "A7/G",
+      "V⁴₂/vi"
+    ],
+    "Gm7/D": [
+      "Gm/D",
+      "ii⁶₄"
+    ],
+    "F7/A": [
+      "F7/A",
+      "V⁶₅/IV"
+    ],
+    "B♭/D": [
+      "B♭/D",
+      "IV⁶"
+    ],
+    "Gm/B♭": [
+      "Gm/B♭",
+      "ii⁶"
+    ],
+    "C7/G": [
+      "C7/G",
+      "V⁴₃"
+    ],
+    "Fmaj7/E": [
+      "C7/E",
+      "V⁶₅"
+    ],
+    "Em7♭5/B♭": [
+      "C7/B♭",
+      "V⁴₂"
+    ],
+    "Dm7/C": [
+      "F/C",
+      "I⁶₄"
+    ],
+    "B♭maj7": [
+      "B♭",
+      "IV"
+    ]
+  },
+  "addChords": {
+    "F♯°7": [
+      "F♯",
+      "A",
+      "C",
+      "E♭"
+    ],
+    "C♯°7": [
+      "C♯",
+      "E",
+      "G",
+      "B♭"
+    ]
+  },
+  "tips": [
+    "<b>Each hand plays its own melody.</b> It is a canon: the left hand copies the right hand one bar later. Learn bars 1 to 4 hands apart before putting them together.",
+    "<b>Bars 1 to 12 move from F to C major.</b> The middle part (bars 13 to 25) passes through G minor and D minor, then the music comes home to F.",
+    "<b>Watch the diminished chords in bars 15 and 19.</b> They are the tense moments that lead into G minor and D minor.",
+    "<b>Feel one bouncy pulse per bar</b> in 3/4. Play the eighth notes lightly detached and the sixteenths smooth."
+  ],
+  "fact": "Bach arranged the 15 two-part Inventions by key, climbing step by step from C major up to B minor and leaving out keys with many sharps or flats.",
+  "barChords": {
+    "9": [
+      [
+        "G7/F",
+        "V⁴₂/V",
+        0,
+        6
+      ]
+    ]
+  }
+}

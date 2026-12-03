@@ -1,0 +1,78 @@
+{
+  "id": "burgmuller-arabesque",
+  "title": "Arabesque, Op. 100 No. 2",
+  "titleHtml": "<em>Arabesque</em>, Op. 100 No. 2",
+  "composer": "Friedrich Burgmüller",
+  "eyebrow": "Friedrich Burgmüller · 25 Easy Studies, Op. 100 No. 2, 1851",
+  "tempo": "Allegro scherzando",
+  "difficulty": 2,
+  "era": "Romantic",
+  "mood": "Playful",
+  "minutes": 1,
+  "defaultStyle": "orig",
+  "leftHandName": "Original left hand",
+  "repeatsOut": false,
+  "startTempo": 160,
+  "blurb": "Quick, light runs in A minor over short staccato chords. It sounds harder than it is: almost every bar is Am, Dm or E.",
+  "tips": [
+    "<b>Bars 1 to 2 are the left hand alone:</b> short Am chords that set the speed. Keep them crisp and detached.",
+    "<b>Each run is five notes under one slur,</b> ending on a short eighth note. Play bars 3 to 6 very slowly at first and keep the fingers close to the keys.",
+    "<b>Bars 12 to 19 hand the runs to the left hand</b> while the right hand plays longer notes over E, Am and Dm. Practise the left hand alone here.",
+    "<b>Bar 32 is marked “risoluto”:</b> strong and decided. Both hands run down together to the loud A minor chord at the end."
+  ],
+  "symmap": {
+    "G7": [
+      "G7",
+      "V⁷/III"
+    ],
+    "A/C♯": [
+      "A/C♯",
+      "V⁶/iv"
+    ],
+    "G7/D": [
+      "Dm",
+      "iv"
+    ],
+    "Am7": [
+      "Dm",
+      "iv"
+    ],
+    "Fmaj7": [
+      "Dm/F",
+      "iv⁶"
+    ],
+    "Dm6": [
+      "B7/D♯",
+      "V⁶₅/V"
+    ],
+    "Cmaj7": [
+      "E7/B",
+      "V⁴₃"
+    ],
+    "E7sus/A": [
+      "E7/A",
+      "V⁷"
+    ],
+    "E/G♯": [
+      "E/G♯",
+      "V⁶"
+    ],
+    "Dm/A": [
+      "Dm/A",
+      "iv⁶₄"
+    ],
+    "E7/D": [
+      "E7/D",
+      "V⁴₂"
+    ]
+  },
+  "addChords": {
+    "B7": [
+      "B",
+      "D♯",
+      "F♯",
+      "A"
+    ]
+  },
+  "fact": "Burgmüller’s 25 Easy Studies are especially loved in Japan, where they are a standard part of almost every young pianist’s lessons."
+}

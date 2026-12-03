@@ -1,0 +1,94 @@
+{
+ "id": "chopin-raindrop-prelude",
+ "title": "Prelude in D♭ major, Op. 28 No. 15 “Raindrop”",
+ "titleHtml": "“Raindrop” Prelude in <em>D♭ major</em>",
+ "composer": "Frédéric Chopin",
+ "eyebrow": "Frédéric Chopin · 24 Preludes, Op. 28 No. 15, 1839",
+ "tempo": "Sostenuto",
+ "difficulty": 2,
+ "era": "Romantic",
+ "mood": "Melancholy",
+ "minutes": 5,
+ "defaultStyle": "orig",
+ "leftHandName": "Chopin's left hand",
+ "repeatsOut": false,
+ "startTempo": 100,
+ "blurb": "A gentle song in D♭ major over a repeated A♭ that never stops, like rain on a roof. The middle turns dark and loud in C♯ minor, then the calm tune comes back.",
+ "tips": [
+  "<b>Bars 1 to 27 are the calm song in D♭ major.</b> Under it, A♭ repeats on every eighth note. Keep that note soft and even, a little quieter than the tune.",
+  "<b>Bar 28 starts the dark middle section in C♯ minor.</b> The repeated A♭ is now written as G♯ (the same key), and slow chords such as C♯m and G♯ build up beneath it.",
+  "<b>Bars 60 to 75 are the loud climax.</b> Practise the big chords as Block chords first, then add the repeated G♯ on top.",
+  "<b>Bar 76 brings back the opening tune in D♭.</b> In bars 82 and 83 the right hand plays alone, then the piece fades out on D♭."
+ ],
+ "symmap": {
+  "A♭7/E♭": [
+   "A♭7",
+   "V⁷"
+  ],
+  "A♭7/C": [
+   "A♭7",
+   "V⁷"
+  ],
+  "A♭7/G♭": [
+   "A♭7",
+   "V⁷"
+  ],
+  "Fm7/C": [
+   "Fm/A♭",
+   "iii⁶"
+  ],
+  "E♭m7/G♭": [
+   "G♭",
+   "IV"
+  ],
+  "E♭7": [
+   "E♭7",
+   "V⁷/V"
+  ],
+  "F7": [
+   "F7",
+   "V⁷/vi"
+  ],
+  "F7/A": [
+   "F7/A",
+   "V⁶₅/vi"
+  ],
+  "C°": [
+   "C°",
+   "vii°/vi"
+  ],
+  "F7sus/B♭": [
+   "B♭sus4",
+   "vi sus4"
+  ],
+  "A♭m6": [
+   "A♭m6",
+   "v"
+  ],
+  "C♯7/E♯": [
+   "C♯7/E♯",
+   "V⁶₅/iv"
+  ],
+  "A♯m7♭5/G♯": [
+   "C♯m/G♯",
+   "i⁶₄"
+  ],
+  "Fm/A♭": [
+   "G♯",
+   "V"
+  ]
+ },
+ "addChords": {
+  "G♭": [
+   "G♭",
+   "B♭",
+   "D♭"
+  ],
+  "B♭sus4": [
+   "B♭",
+   "E♭",
+   "F"
+  ]
+ },
+ "fact": "Chopin finished his Preludes on Majorca in the rainy winter of 1838 to 1839. The nickname “Raindrop” is not his: it grew from George Sand’s memoir of that stay, where rain dripped on the old monastery roof."
+}

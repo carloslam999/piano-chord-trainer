@@ -1,0 +1,116 @@
+{
+ "id": "liszt-consolation-3",
+ "title": "Consolation No. 3 in D♭ major",
+ "titleHtml": "Consolation No. 3 in <em>D♭ major</em>",
+ "composer": "Franz Liszt",
+ "eyebrow": "Franz Liszt · Consolations, S. 172 No. 3, published 1850",
+ "tempo": "Lento placido",
+ "difficulty": 2,
+ "era": "Romantic",
+ "mood": "Calm",
+ "minutes": 4.5,
+ "defaultStyle": "orig",
+ "leftHandName": "Liszt's left hand",
+ "repeatsOut": false,
+ "startTempo": 72,
+ "blurb": "Liszt at his gentlest: a long, singing melody over a soft, rippling left hand and a low D♭ that keeps ringing. It feels like a Chopin nocturne and is a great first Liszt piece.",
+ "tips": [
+  "<b>The left hand ripples in triplets</b> over a deep D♭ in the bass. Hold that bass note with the pedal and keep the triplets very soft.",
+  "<b>The melody enters in bar 3.</b> Play it a little louder than everything else. Bars 3 to 9 are mostly D♭ with gentle colour chords (B♭m, D♭maj7).",
+  "<b>Bars 26 to 40 travel far from home</b>: F minor, F major, then a short visit to A minor (bars 33 to 38) and A major, before A♭7 in bar 42 leads back to D♭.",
+  "<b>Near the end (bars 55 and 56) an A major chord floats over the low D♭.</b> Loop it with Block chords to hear the magic, then let the last bars fade on D♭."
+ ],
+ "symmap": {
+  "B♭m/D♭": [
+   "B♭m/D♭",
+   "vi⁶"
+  ],
+  "C": [
+   "C7",
+   "V⁷/iii"
+  ],
+  "F°7": [
+   "F°7",
+   "iii°⁷"
+  ],
+  "E♭m/G♭": [
+   "E♭m/G♭",
+   "ii⁶"
+  ],
+  "B♭m7/A♭": [
+   "D♭/A♭",
+   "I⁶₄"
+  ],
+  "Fm7/A♭": [
+   "A♭7",
+   "V⁷"
+  ],
+  "Fsus4": [
+   "C7/F",
+   "V⁷/III"
+  ],
+  "F": [
+   "F",
+   "III"
+  ],
+  "Dm7/F": [
+   "Dm7/F",
+   "iv⁷ (A minor)"
+  ],
+  "Am/E": [
+   "Am/E",
+   "i⁶₄ (A minor)"
+  ],
+  "E7": [
+   "E7",
+   "V⁷ (A minor)"
+  ],
+  "Am": [
+   "Am",
+   "i (A minor)"
+  ],
+  "F♯m7/A": [
+   "A6",
+   "♭VI"
+  ],
+  "A/C♯": [
+   "A/C♯",
+   "♭VI"
+  ],
+  "B♭m/F": [
+   "B♭m/F",
+   "vi⁶₄"
+  ],
+  "Fm7": [
+   "D♭maj7",
+   "Imaj⁷"
+  ],
+  "B♭m7/D♭": [
+   "D♭",
+   "I"
+  ],
+  "D♭7/A♭": [
+   "D♭7",
+   "V⁷/IV"
+  ],
+  "B♭m7/F": [
+   "D♭",
+   "I"
+  ]
+ },
+ "addChords": {
+  "C7": [
+   "C",
+   "E",
+   "G",
+   "B♭"
+  ],
+  "A6": [
+   "A",
+   "C♯",
+   "E",
+   "F♯"
+  ]
+ },
+ "fact": "Liszt borrowed the title from “Consolations”, an 1830 book of poems by his friend, the French writer Charles-Augustin Sainte-Beuve."
+}

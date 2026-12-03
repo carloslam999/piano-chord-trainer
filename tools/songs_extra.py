@@ -225,6 +225,13 @@ for P in PIECES:
     for b in D['bars']:   # piece-specific corrections
         for c in b['chords']:
             if c[0] in P.get('symmap', {}): c[0], c[1] = P['symmap'][c[0]]
+    for b in D['bars']:   # a whole bar written out by hand ("barChords": {"22": [[sym, roman, start, length], ...]}), then merge repeats
+        if str(b['n']) in P.get('barChords', {}): b['chords'] = [list(c) for c in P['barChords'][str(b['n'])]]
+        merged = []
+        for c in b['chords']:
+            if merged and merged[-1][0] == c[0]: merged[-1][3] = round(c[2] + c[3] - merged[-1][2], 3)
+            else: merged.append(c)
+        b['chords'] = merged
     for sym in {c[0] for b in D['bars'] for c in b['chords']}:
         base = sym.split('/')[0]
         if base not in CH:   # a plain triad added by a correction

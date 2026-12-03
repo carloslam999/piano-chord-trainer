@@ -1,0 +1,128 @@
+{
+ "id": "chopin-fantaisie-impromptu",
+ "title": "Fantaisie-Impromptu in C♯ minor, Op. 66",
+ "titleHtml": "Fantaisie-Impromptu in <em>C♯ minor</em>",
+ "composer": "Frédéric Chopin",
+ "eyebrow": "Frédéric Chopin · Fantaisie-Impromptu, Op. 66, written 1834, published 1855",
+ "tempo": "Allegro agitato",
+ "difficulty": 3,
+ "era": "Romantic",
+ "mood": "Melancholy",
+ "minutes": 5,
+ "defaultStyle": "orig",
+ "leftHandName": "Chopin's left hand",
+ "repeatsOut": false,
+ "startTempo": 160,
+ "blurb": "A whirlwind of fast notes in C♯ minor around one of Chopin’s most beautiful slow melodies in D♭ major. The chords change slowly, so the chord view is a real help.",
+ "tips": [
+  "<b>Watch the four against three.</b> The right hand plays four sixteenths per beat while the left hand plays three triplet notes. Practise one beat slowly, hands together, until the first notes line up and the rest just flow.",
+  "<b>Bars 1 to 4 are the left hand alone</b>, starting on a low G♯. The right hand races in at bar 5. Use Block chords to learn the harmony first: mostly C♯m, G♯7 and F♯m.",
+  "<b>Bar 41 slows down and changes key to D♭ major</b> (the same notes as C♯ major, written with flats). From bar 43 the singing middle melody uses D♭, A♭, G♭ and E♭m.",
+  "<b>Bar 83 brings back the fast music in C♯ minor.</b> In the coda (bar 119 to the end) the left hand quietly remembers the slow melody under the right-hand swirls, ending on C♯ major."
+ ],
+ "symmap": {
+  "C♯m6": [
+   "C♯m",
+   "i"
+  ],
+  "D♯m7♭5/A": [
+   "D♯m7♭5/A",
+   "iiø⁴₂"
+  ],
+  "B7": [
+   "B7",
+   "V⁷/III"
+  ],
+  "B7/A": [
+   "B7/A",
+   "V⁴₂/III"
+  ],
+  "C°7": [
+   "B♯°7",
+   "vii°⁷"
+  ],
+  "G♯7/B♯": [
+   "G♯7/B♯",
+   "V⁶₅"
+  ],
+  "F♯m6": [
+   "F♯m6",
+   "iv (add 6)"
+  ],
+  "C♯7/G♯": [
+   "C♯7/G♯",
+   "V⁷/iv"
+  ],
+  "F♯m/A": [
+   "F♯m/A",
+   "iv⁶"
+  ],
+  "A♭7/G♭": [
+   "A♭7/G♭",
+   "V⁴₂"
+  ],
+  "D♭/F": [
+   "D♭/F",
+   "I⁶"
+  ],
+  "A♭/E♭": [
+   "A♭/E♭",
+   "V⁶₄"
+  ],
+  "B♭": [
+   "B♭7",
+   "V⁷/ii"
+  ],
+  "F": [
+   "F",
+   "V/vi"
+  ],
+  "E♭7": [
+   "E♭7",
+   "V⁷/V"
+  ],
+  "D♭m6": [
+   "A♭",
+   "V"
+  ],
+  "F♯m7/C♯": [
+   "F♯m/C♯",
+   "iv⁶₄"
+  ],
+  "G♯sus4/C♯": [
+   "C♯",
+   "I"
+  ],
+  "D♯7sus/A♯": [
+   "C♯",
+   "I"
+  ],
+  "G♯7sus/F♯": [
+   "G♯7/F♯",
+   "V⁴₂"
+  ],
+  "C♯/E♯": [
+   "C♯/E♯",
+   "I⁶"
+  ],
+  "C♯/G♯": [
+   "C♯/G♯",
+   "I⁶₄"
+  ]
+ },
+ "addChords": {
+  "B♯°7": [
+   "B♯",
+   "D♯",
+   "F♯",
+   "A"
+  ],
+  "B♭7": [
+   "B♭",
+   "D",
+   "F",
+   "A♭"
+  ]
+ },
+ "fact": "Chopin never published this piece. His friend Julian Fontana printed it after his death, in 1855. Its slow middle tune later became the 1918 hit song “I’m Always Chasing Rainbows”."
+}

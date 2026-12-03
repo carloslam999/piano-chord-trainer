@@ -1,0 +1,100 @@
+{
+  "id": "tchaikovsky-wooden-soldiers",
+  "title": "March of the Wooden Soldiers",
+  "titleHtml": "March of the <em>Wooden Soldiers</em>",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "eyebrow": "Tchaikovsky · Album for the Young, Op. 39 No. 5, 1878",
+  "tempo": "Tempo di marcia",
+  "difficulty": 1,
+  "era": "Romantic",
+  "mood": "Playful",
+  "minutes": 1.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Tchaikovsky's left hand",
+  "repeatsOut": false,
+  "startTempo": 150,
+  "blurb": "Toy soldiers marching in short, crisp chords. Built mostly on D, G and A7, with a middle section that turns to A major.",
+  "tips": [
+    "<b>Bars 1 to 4 are the march pattern:</b> D, then a dotted rhythm over G. The same two bars come back again and again.",
+    "<b>Make the dotted rhythm snappy.</b> The long note is three times the short one: count “1-e-and-a” and play on “1” and “a”.",
+    "<b>Bars 17 to 32 move to A major,</b> with a B♭ that rubs against the A. Bars 21 to 24 pass through C♯, F♯m, Bm and E7.",
+    "<b>Bar 33 brings back the opening.</b> Keep every chord short and the tempo steady, like soldiers marching."
+  ],
+  "symmap": {
+    "C♯m7♭5/G": [
+      "A7/G",
+      "V⁴₂"
+    ],
+    "A7sus/D": [
+      "A7",
+      "V⁷"
+    ],
+    "C♯m7♭5": [
+      "A7",
+      "V⁷"
+    ],
+    "A/E": [
+      "A/E",
+      "V⁶₄"
+    ],
+    "E": [
+      "E",
+      "V/V"
+    ],
+    "C♯": [
+      "C♯",
+      "V/iii"
+    ],
+    "E7": [
+      "E7",
+      "V⁷/V"
+    ],
+    "C♯m7/E": [
+      "E",
+      "V/V"
+    ],
+    "C♯m7♭5/B": [
+      "A7",
+      "V⁷"
+    ],
+    "F♯m7/A": [
+      "A",
+      "V"
+    ],
+    "G/D": [
+      "G/D",
+      "IV⁶₄"
+    ],
+    "Dm/A": [
+      "Dm/A",
+      "i⁶₄"
+    ],
+    "Bm/D": [
+      "Bm/D",
+      "vi⁶"
+    ],
+    "Em/G": [
+      "Em/G",
+      "ii⁶"
+    ]
+  },
+  "addChords": {
+    "A7": [
+      "A",
+      "C♯",
+      "E",
+      "G"
+    ]
+  },
+  "fact": "Toy soldiers came back in Tchaikovsky’s ballet The Nutcracker (1892), where the Nutcracker leads an army of them into battle against the Mouse King.",
+  "barChords": {
+    "24": [
+      [
+        "E7",
+        "V⁷/V",
+        0,
+        4
+      ]
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "bach-musette-d",
+  "title": "Musette in D major, BWV Anh. 126",
+  "titleHtml": "Musette in <em>D major</em>",
+  "composer": "Johann Sebastian Bach",
+  "eyebrow": "Anna Magdalena Bach Notebook, BWV Anh. 126, 1725 · composer unknown",
+  "tempo": "Moderato",
+  "difficulty": 1,
+  "era": "Baroque",
+  "mood": "Playful",
+  "minutes": 1,
+  "defaultStyle": "orig",
+  "leftHandName": "Original left hand",
+  "repeatsOut": false,
+  "startTempo": 130,
+  "blurb": "A cheerful little dance over a left hand that jumps between octaves, like a bagpipe drone. It uses just a few chords: D, A and E.",
+  "tips": [
+    "<b>Learn the left hand first.</b> In bars 1 to 2 it jumps between a low D and the D an octave higher. Keep the hand in an octave shape and let the wrist do the work.",
+    "<b>Bars 3 to 4 and 7 to 8 are in unison:</b> both hands play the same notes an octave apart. Practise them hands together very slowly.",
+    "<b>The second half (bar 9) moves to A major.</b> The left hand drone changes to A, then to E from bar 13, before the music settles on A.",
+    "<b>Count two beats per bar</b> and keep the sixteenth notes light and even. Each half is played twice."
+  ],
+  "symmap": {
+    "F♯m": [
+      "D",
+      "I"
+    ],
+    "Gmaj7": [
+      "G",
+      "IV"
+    ],
+    "Em": [
+      "E",
+      "V/V"
+    ],
+    "Em7": [
+      "E7",
+      "V⁷/V"
+    ],
+    "C♯m/E": [
+      "E",
+      "V/V"
+    ],
+    "E7": [
+      "E7",
+      "V⁷/V"
+    ],
+    "Dmaj7/C♯": [
+      "A/C♯",
+      "V⁶"
+    ],
+    "Asus4/E": [
+      "A",
+      "V"
+    ]
+  },
+  "addChords": {
+    "G": [
+      "G",
+      "B",
+      "D"
+    ]
+  },
+  "fact": "A musette is a small French bagpipe that was fashionable at court in the 1700s. The repeated low notes in the left hand copy its drone. Nobody knows for sure who wrote this piece."
+}

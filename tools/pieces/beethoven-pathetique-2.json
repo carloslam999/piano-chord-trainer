@@ -1,0 +1,128 @@
+{
+ "id": "beethoven-pathetique-2",
+ "title": "Pathétique Sonata, 2nd movement",
+ "titleHtml": "Pathétique Sonata, <em>2nd movement</em>",
+ "composer": "Ludwig van Beethoven",
+ "eyebrow": "Ludwig van Beethoven · Sonata No. 8, Op. 13, 1798",
+ "tempo": "Adagio cantabile",
+ "difficulty": 3,
+ "era": "Classical",
+ "mood": "Calm",
+ "minutes": 5,
+ "defaultStyle": "orig",
+ "leftHandName": "Beethoven's left hand",
+ "repeatsOut": false,
+ "startTempo": 48,
+ "blurb": "One of the most beautiful slow tunes Beethoven wrote, sung over a gentle flowing accompaniment in A♭ major. The chords are mostly A♭ and E♭7.",
+ "symmap": {
+  "A♭maj7": [
+   "A♭",
+   "I"
+  ],
+  "Gm7♭5/D♭": [
+   "E♭7/D♭",
+   "V⁴₂"
+  ],
+  "E♭7/D♭": [
+   "E♭7/D♭",
+   "V⁴₂"
+  ],
+  "E♭7/G": [
+   "E♭7/G",
+   "V⁶₅"
+  ],
+  "A♭/C": [
+   "A♭/C",
+   "I⁶"
+  ],
+  "B♭7/F": [
+   "B♭7/F",
+   "V⁴₃/V"
+  ],
+  "F7": [
+   "F7",
+   "V⁷/ii"
+  ],
+  "E♭7sus/A♭": [
+   "E♭7/A♭",
+   "V⁷"
+  ],
+  "B♭7": [
+   "B♭7",
+   "V⁷/V"
+  ],
+  "C/E": [
+   "C/E",
+   "V⁶/vi"
+  ],
+  "C7/G": [
+   "C7/G",
+   "V⁴₃/vi"
+  ],
+  "F°7/C♭": [
+   "B°7",
+   "vii°⁷/iii"
+  ],
+  "Fm7/A♭": [
+   "Fm/A♭",
+   "vi⁶"
+  ],
+  "E♭/B♭": [
+   "E♭/B♭",
+   "V⁶₄"
+  ],
+  "B7/A": [
+   "B7/A",
+   "V⁴₂/♭VI"
+  ],
+  "E/G♯": [
+   "E/G♯",
+   "♭VI⁶"
+  ],
+  "G♭7/D♭": [
+   "F♯7/C♯",
+   "V⁴₃/V"
+  ],
+  "E/B": [
+   "E/B",
+   "♭VI⁶₄"
+  ],
+  "E": [
+   "E",
+   "♭VI"
+  ],
+  "B7/F♯": [
+   "B7/F♯",
+   "V⁴₃/♭VI"
+  ],
+  "F°7": [
+   "F°7",
+   "vii°⁷/V"
+  ],
+  "B♭m7♭5/F♭": [
+   "B♭m7♭5/F♭",
+   "iiø⁴₃"
+  ]
+ },
+ "addChords": {
+  "B°7": [
+   "B",
+   "D",
+   "F",
+   "A♭"
+  ],
+  "F♯7": [
+   "F♯",
+   "A♯",
+   "C♯",
+   "E"
+  ]
+ },
+ "tips": [
+  "<b>Bars 1 to 8 are the famous tune,</b> over A♭, E♭7 and a few passing chords. Beethoven plays it twice: bars 9 to 16 repeat it an octave higher.",
+  "<b>Three layers at once:</b> the melody on top, flowing sixteenth notes in the middle and a slow bass. Practise the melody with the bass first, then add the middle.",
+  "<b>Bars 37 to 50 are the stormy middle,</b> with triplets in A♭ minor that move to E major. Loop them slowly with Block chords.",
+  "<b>Count slowly in eighth notes,</b> four per bar. The tune returns in bar 51, and the quiet ending (bars 66 to 73) rocks between A♭ and E♭7."
+ ],
+ "fact": "The slow movement’s melody became the chorus of Billy Joel’s 1983 song “This Night”, and Joel listed Beethoven as a co-writer."
+}

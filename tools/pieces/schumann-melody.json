@@ -1,0 +1,70 @@
+{
+  "id": "schumann-melody",
+  "title": "Melody, Op. 68 No. 1",
+  "titleHtml": "<em>Melody</em>, Op. 68 No. 1",
+  "composer": "Robert Schumann",
+  "eyebrow": "Robert Schumann · Album for the Young, Op. 68 No. 1, 1848",
+  "tempo": "Pas vite (not fast)",
+  "difficulty": 1,
+  "era": "Romantic",
+  "mood": "Calm",
+  "minutes": 1.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Schumann's left hand",
+  "repeatsOut": true,
+  "startTempo": 120,
+  "blurb": "The first piece in Schumann’s album for children: a gentle tune over a flowing left hand, almost all in C major with C, G7, F and Dm.",
+  "tips": [
+    "<b>Bars 1 to 4 are the main tune,</b> and they are played twice (bars 5 to 8 here). The tune steps down E, D, C, B over C and G7.",
+    "<b>The left hand moves in steady eighth notes.</b> Learn it alone first; it is a second, quieter melody, not just chords.",
+    "<b>Bars 9 to 12 are a new phrase</b> that starts over G7 and climbs, then the opening comes back in bar 13.",
+    "<b>Keep it smooth and singing.</b> Connect the notes (legato) and let the tune be a little louder than the left hand."
+  ],
+  "symmap": {
+    "Cmaj7": [
+      "C",
+      "I"
+    ],
+    "Fmaj7/E": [
+      "C/E",
+      "I⁶"
+    ],
+    "Em7": [
+      "G",
+      "V"
+    ],
+    "Bm7/D": [
+      "D7",
+      "V⁷/V"
+    ],
+    "G7sus/F": [
+      "G7/F",
+      "V⁴₂"
+    ],
+    "Gmaj7/F♯": [
+      "G",
+      "V"
+    ],
+    "Em": [
+      "C/E",
+      "I⁶"
+    ],
+    "G7/F": [
+      "G7/F",
+      "V⁴₂"
+    ],
+    "C/E": [
+      "C/E",
+      "I⁶"
+    ]
+  },
+  "addChords": {
+    "D7": [
+      "D",
+      "F♯",
+      "A",
+      "C"
+    ]
+  },
+  "fact": "Schumann wrote the first pieces of Album for the Young in 1848 as a birthday present for his eldest daughter Marie, who was turning seven."
+}

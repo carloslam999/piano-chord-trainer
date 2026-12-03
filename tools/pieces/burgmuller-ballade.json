@@ -1,0 +1,49 @@
+{
+ "id": "burgmuller-ballade",
+ "title": "Ballade, Op. 100 No. 15",
+ "titleHtml": "<em>Ballade</em>, Op. 100 No. 15",
+ "composer": "Friedrich Burgmüller",
+ "eyebrow": "Friedrich Burgmüller · 25 Easy Studies, Op. 100 No. 15, c. 1851",
+ "tempo": "Allegro con brio",
+ "difficulty": 2,
+ "era": "Romantic",
+ "mood": "Melancholy",
+ "minutes": 2.5,
+ "defaultStyle": "orig",
+ "leftHandName": "Burgmüller's left hand",
+ "repeatsOut": false,
+ "startTempo": 140,
+ "blurb": "Mysterious and dramatic: the left hand tells the story with a dark tune while the right hand taps C minor chords above it. Then a sunny C major middle section.",
+ "symmap": {
+  "A°7": [
+   "A°7",
+   "vii°⁷/V"
+  ],
+  "F+": [
+   "A",
+   "V/ii"
+  ],
+  "Cmaj7": [
+   "C",
+   "I"
+  ],
+  "Cmaj7/B": [
+   "Cm",
+   "i"
+  ]
+ },
+ "addChords": {
+  "A": [
+   "A",
+   "C♯",
+   "E"
+  ]
+ },
+ "tips": [
+  "<b>The melody is in the left hand.</b> In bars 1 to 30 the right hand repeats soft staccato C minor chords while the left hand plays the tune. Learn the left hand first.",
+  "<b>The right hand barely moves.</b> It plays C, E♭, G and slips to C, E♭, F♯ in bars 8, 10, 16 and 18. Keep those chords short and light.",
+  "<b>Bars 31 to 56 switch to C major</b> with the tune in the right hand, then bar 57 brings back the C minor opening. In the ending (bar 87 on) both hands play the tune together.",
+  "<b>The time is 3/8:</b> feel one quick pulse per bar, and keep the staccato chords crisp and even."
+ ],
+ "fact": "Burgmüller was born in Germany but made his career in Paris, where he also wrote ballet music, including La Péri (1843). Every one of his 25 Easy Studies has a title that tells a little story."
+}

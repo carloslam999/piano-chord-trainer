@@ -1,0 +1,50 @@
+{
+  "id": "schumann-happy-farmer",
+  "title": "The Happy Farmer, Op. 68 No. 10",
+  "titleHtml": "The Happy <em>Farmer</em>",
+  "composer": "Robert Schumann",
+  "eyebrow": "Robert Schumann · Album for the Young, Op. 68 No. 10, 1848",
+  "tempo": "Frais et gaillard (fresh and lively)",
+  "difficulty": 1,
+  "era": "Romantic",
+  "mood": "Playful",
+  "minutes": 1,
+  "defaultStyle": "orig",
+  "leftHandName": "Schumann's left hand",
+  "repeatsOut": false,
+  "startTempo": 140,
+  "blurb": "A cheerful farmer’s song where the left hand plays the tune and the right hand adds short off-beat chords. Mostly F, B♭ and C7.",
+  "tips": [
+    "<b>The tune is in the left hand.</b> In bars 1 to 8 the left hand sings the melody while the right hand only plays short chords between the beats. Learn the left hand alone first.",
+    "<b>The right hand chords come on the off-beats.</b> Count “1-and, 2-and” and play the chords on the “and”. Keep them light and short.",
+    "<b>From bar 9 the right hand takes over the tune,</b> and in bars 11 to 12 both hands play it together, an octave apart.",
+    "<b>Bars 15 to 20 repeat bars 9 to 14.</b> Learn that section once and you know the end of the piece."
+  ],
+  "symmap": {
+    "Em7": [
+      "G7/D",
+      "V⁷/V"
+    ],
+    "C7/B♭": [
+      "C7/B♭",
+      "V⁴₂"
+    ],
+    "F/A": [
+      "F/A",
+      "I⁶"
+    ],
+    "F/C": [
+      "F/C",
+      "I⁶₄"
+    ]
+  },
+  "addChords": {
+    "G7": [
+      "G",
+      "B",
+      "D",
+      "F"
+    ]
+  },
+  "fact": "Schumann split Album for the Young into two parts. The first 18 pieces, including this one, are for younger children; the rest are marked “for older ones”."
+}

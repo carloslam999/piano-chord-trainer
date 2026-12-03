@@ -1,0 +1,57 @@
+{
+ "id": "brahms-waltz-op39-15",
+ "title": "Waltz in A♭ major, Op. 39 No. 15",
+ "titleHtml": "Waltz in <em>A♭ major</em>",
+ "composer": "Johannes Brahms",
+ "eyebrow": "Johannes Brahms · 16 Waltzes, Op. 39 No. 15 (original solo version), 1865",
+ "tempo": "Waltz tempo",
+ "difficulty": 2,
+ "era": "Romantic",
+ "mood": "Calm",
+ "minutes": 2,
+ "defaultStyle": "orig",
+ "leftHandName": "Brahms's left hand",
+ "repeatsOut": false,
+ "startTempo": 140,
+ "blurb": "Brahms’s famous lullaby-like waltz: a tender tune in thirds and sixths over a gentle waltz bass. Mostly A♭, D♭, Fm and E♭7, so the chords are friendly.",
+ "tips": [
+  "<b>Bars 1 to 8 are the whole idea:</b> A♭, D♭, A♭, then Fm and a turn to C minor. Bars 9 to 16 repeat it.",
+  "<b>The right hand plays the tune in pairs of notes</b> (thirds and sixths). Practise the top note alone first, then add the lower note.",
+  "<b>Bars 17 to 22 walk round a chain of chords:</b> E♭7, A♭, A♭7, D♭, B♭7, E♭7. Loop them with Block chords to hear each step pull to the next.",
+  "<b>From bar 37 the right hand fills in with triplets</b> as the tune returns an octave higher. Count “1-and-a” for each beat and keep the waltz lilt gentle."
+ ],
+ "symmap": {
+  "B♭m7/A♭": [
+   "D♭/A♭",
+   "IV⁶₄"
+  ],
+  "Fm7": [
+   "Fm",
+   "vi"
+  ],
+  "G7": [
+   "G7",
+   "V⁷/iii"
+  ],
+  "B♭7": [
+   "B♭7",
+   "V⁷/V"
+  ],
+  "A♭7": [
+   "A♭7",
+   "V⁷/IV"
+  ],
+  "A♭/C": [
+   "A♭/C",
+   "I⁶"
+  ]
+ },
+ "addChords": {
+  "Fm": [
+   "F",
+   "A♭",
+   "C"
+  ]
+ },
+ "fact": "Brahms first wrote these 16 waltzes for piano duet in 1865 and dedicated them to the Viennese critic Eduard Hanslick. They sold so well that he also made solo versions, including an easier one."
+}

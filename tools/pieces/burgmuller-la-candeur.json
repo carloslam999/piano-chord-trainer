@@ -1,0 +1,46 @@
+{
+  "id": "burgmuller-la-candeur",
+  "title": "La Candeur, Op. 100 No. 1",
+  "titleHtml": "La <em>Candeur</em>",
+  "composer": "Friedrich Burgmüller",
+  "eyebrow": "Friedrich Burgmüller · 25 Easy Studies, Op. 100 No. 1, 1851",
+  "tempo": "Moderato",
+  "difficulty": 1,
+  "era": "Romantic",
+  "mood": "Calm",
+  "minutes": 1,
+  "defaultStyle": "orig",
+  "leftHandName": "Original left hand",
+  "repeatsOut": false,
+  "startTempo": 170,
+  "blurb": "“Frankness”: a smooth, simple study where one hand flows in eighth notes while the other holds chords. Mostly C, F and G7.",
+  "tips": [
+    "<b>Bars 1 to 8: the right hand flows, the left hand holds.</b> The left hand plays one whole-note chord per bar (C, F, G7, D7), so you can watch the right hand.",
+    "<b>Bars 9 to 12 swap the roles.</b> Now the left hand moves in eighth notes, and the right hand answers with short figures and long held notes.",
+    "<b>Bar 13 has the one tense chord,</b> a diminished chord with E♭ and F♯ that leads back to C. Bars 18 and 20 add a soft F minor colour (A♭).",
+    "<b>Play every group of four eighth notes smoothly</b> under one slur, and lift gently at the end of each group."
+  ],
+  "symmap": {
+    "D7": [
+      "D7",
+      "V⁷/V"
+    ],
+    "A°7": [
+      "A°7",
+      "vii°⁷/V"
+    ],
+    "F/C": [
+      "F/C",
+      "IV⁶₄"
+    ],
+    "G7/B": [
+      "G7/B",
+      "V⁶₅"
+    ],
+    "Fm/C": [
+      "Fm/C",
+      "iv⁶₄"
+    ]
+  },
+  "fact": "Burgmüller was born in Germany but moved to Paris in 1832 and stayed for the rest of his life. He gave each of the 25 studies a French title naming a mood or picture."
+}

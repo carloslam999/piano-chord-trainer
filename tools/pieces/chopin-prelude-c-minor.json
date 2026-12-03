@@ -1,0 +1,24 @@
+{
+ "id": "chopin-prelude-c-minor",
+ "title": "Prelude in C minor, Op. 28 No. 20",
+ "titleHtml": "Prelude in <em>C minor</em>",
+ "composer": "Frédéric Chopin",
+ "eyebrow": "Frédéric Chopin · 24 Preludes, Op. 28, 1839",
+ "tempo": "Largo",
+ "difficulty": 2,
+ "era": "Romantic",
+ "mood": "Melancholy",
+ "minutes": 1.5,
+ "defaultStyle": "orig",
+ "leftHandName": "Chopin's left hand",
+ "repeatsOut": false,
+ "startTempo": 60,
+ "blurb": "Thirteen bars of slow, solemn block chords, one per beat, like a funeral march. A perfect piece for learning to play full chords evenly and with a singing top note.",
+ "tips": [
+  "<b>Every beat is a new chord.</b> Bar 1 is Cm, Fm, G7, Cm. Name each chord and find it with both hands before you play.",
+  "<b>Bars 1 to 4 are loud (ff).</b> Bars 5 to 8 are soft, and bars 9 to 12 repeat them even more softly before a last swell.",
+  "<b>In bars 5 and 6 the bass walks down</b> one half step at a time: C, B, B♭, A, A♭, G, F. Practise the left hand alone to hear it.",
+  "<b>Count four slow beats.</b> Beat 3 is often a dotted eighth and a sixteenth in the top voice: hold the long note, then play the short one quickly. Use the pedal on each beat."
+ ],
+ "fact": "Rachmaninoff wrote a whole set of variations on this prelude in 1903, and Barry Manilow’s song “Could It Be Magic” (1973) is based on it too."
+}

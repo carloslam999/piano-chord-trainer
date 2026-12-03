@@ -1,0 +1,98 @@
+{
+  "id": "beethoven-sonata-op49-2-menuetto",
+  "title": "Sonata in G, Op. 49 No. 2: Tempo di Menuetto",
+  "titleHtml": "Sonata Op. 49 No. 2, <em>Menuetto</em>",
+  "composer": "Ludwig van Beethoven",
+  "eyebrow": "Ludwig van Beethoven · Sonata No. 20, Op. 49 No. 2, 2nd movement, published 1805",
+  "tempo": "Tempo di Menuetto",
+  "difficulty": 2,
+  "era": "Classical",
+  "mood": "Playful",
+  "minutes": 3.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Beethoven's left hand",
+  "repeatsOut": false,
+  "startTempo": 150,
+  "blurb": "A graceful minuet in G major with a tune you will hum for days. The left hand rocks between D7 and G, so the chords are easy to follow.",
+  "tips": [
+    "<b>Bars 1 to 8 are the main tune.</b> The left hand rocks D7 and G in broken eighth notes while the tune leans on long notes. This theme comes back several times.",
+    "<b>Bars 21 to 46 turn to D major,</b> with fast scales and A7 chords. Loop them two bars at a time at a slow speed.",
+    "<b>Bars 68 to 85 are a middle section in C major,</b> over a rocking C in the left hand. The main tune returns in bar 88.",
+    "<b>Feel three beats per bar but keep it light.</b> It starts on the last beat, so count “3, 1-2-3” before you begin."
+  ],
+  "symmap": {
+    "B/D♯": [
+      "B/D♯",
+      "V⁶/vi"
+    ],
+    "C/E": [
+      "C/E",
+      "IV⁶"
+    ],
+    "Gmaj7": [
+      "G",
+      "I"
+    ],
+    "Em7/G": [
+      "G",
+      "I"
+    ],
+    "Am7/G": [
+      "G",
+      "I"
+    ],
+    "F♯m7♭5/E": [
+      "G",
+      "I"
+    ],
+    "A7": [
+      "A7",
+      "V⁷/V"
+    ],
+    "Bm7": [
+      "D",
+      "V"
+    ],
+    "E7/G♯": [
+      "E7/G♯",
+      "V⁶₅/ii"
+    ],
+    "E°7/B♭": [
+      "A♯°7",
+      "vii°⁷/iii"
+    ],
+    "Em7/D": [
+      "G/D",
+      "I⁶₄"
+    ],
+    "Cmaj7/G": [
+      "G",
+      "I"
+    ],
+    "Cmaj7": [
+      "C",
+      "I"
+    ],
+    "F♯7": [
+      "D7",
+      "V⁷"
+    ],
+    "Dmaj7/C♯": [
+      "D",
+      "V"
+    ],
+    "G7/B": [
+      "G7/B",
+      "V⁶₅/IV"
+    ]
+  },
+  "addChords": {
+    "A♯°7": [
+      "A♯",
+      "C♯",
+      "E",
+      "G"
+    ]
+  },
+  "fact": "Beethoven liked this minuet tune so much that he used it again in his Septet, Op. 20, which became one of the most popular works of his lifetime."
+}

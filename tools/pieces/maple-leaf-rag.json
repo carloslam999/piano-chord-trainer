@@ -1,0 +1,116 @@
+{
+ "id": "maple-leaf-rag",
+ "title": "Maple Leaf Rag",
+ "titleHtml": "Maple Leaf <em>Rag</em>",
+ "composer": "Scott Joplin",
+ "eyebrow": "Scott Joplin · Maple Leaf Rag, 1899",
+ "tempo": "Tempo di marcia",
+ "difficulty": 3,
+ "era": "Ragtime",
+ "mood": "Playful",
+ "minutes": 3.5,
+ "defaultStyle": "orig",
+ "leftHandName": "Joplin's left hand",
+ "repeatsOut": true,
+ "startTempo": 120,
+ "blurb": "The rag that made Joplin famous: a bright, syncopated tune over a striding “oom-pah” left hand. Harder than The Entertainer, with big jumps and a key change to D♭ in the trio.",
+ "tips": [
+  "<b>The left hand is ragtime stride:</b> a low bass note on the beat, then a chord on the off-beat. Loop two bars with “Joplin’s left hand” until the jumps feel safe.",
+  "<b>Four tunes, each played twice.</b> A (bars 1 to 32), B (bars 33 to 64), A again (bars 65 to 80), the trio (bars 81 to 112) and the last tune (bars 113 to 144). The repeats are written out here.",
+  "<b>The trio (bar 81) changes key to D♭ major</b>, with A♭7, D♭ and B♭7. Bar 113 goes back to A♭ major.",
+  "<b>Joplin wrote “Tempo di marcia”, a march tempo.</b> Not too fast: count “1-and, 2-and” and let the off-beat accents in the tune do the swinging."
+ ],
+ "symmap": {
+  "E♭7/B♭": [
+   "E♭7",
+   "V⁷"
+  ],
+  "Emaj7": [
+   "F♭",
+   "♭VI"
+  ],
+  "E": [
+   "F♭",
+   "♭VI"
+  ],
+  "D°7": [
+   "D°7",
+   "vii°⁷/V"
+  ],
+  "Fm7/E♭": [
+   "A♭/E♭",
+   "I⁶₄"
+  ],
+  "A♭maj7/E♭": [
+   "A♭/E♭",
+   "I⁶₄"
+  ],
+  "Fm7/A♭": [
+   "A♭",
+   "I"
+  ],
+  "Fm7/C": [
+   "A♭/C",
+   "I⁶"
+  ],
+  "B♭m6": [
+   "E♭7/B♭",
+   "V⁴₃"
+  ],
+  "Gmaj7": [
+   "A♭7",
+   "I⁷"
+  ],
+  "F": [
+   "F",
+   "V/ii"
+  ],
+  "Fm7": [
+   "A♭7/C",
+   "V⁶₅"
+  ],
+  "B♭m7/F": [
+   "D♭/F",
+   "I⁶"
+  ],
+  "E♭m6": [
+   "E♭m",
+   "ii"
+  ],
+  "C♯°7/G": [
+   "G°7",
+   "♯iv°⁷"
+  ],
+  "F7/E♭": [
+   "F7/A",
+   "V⁶₅/ii"
+  ],
+  "Gm7♭5/F": [
+   "E♭7/G",
+   "V⁶₅"
+  ],
+  "Cm7/B♭": [
+   "E♭7/B♭",
+   "V⁴₃"
+  ]
+ },
+ "addChords": {
+  "F♭": [
+   "F♭",
+   "A♭",
+   "C♭"
+  ],
+  "E♭m": [
+   "E♭",
+   "G♭",
+   "B♭"
+  ],
+  "G°7": [
+   "G",
+   "B♭",
+   "D♭",
+   "F♭"
+  ]
+ },
+ "fact": "Joplin named it after the Maple Leaf Club, a social club in Sedalia, Missouri. His 1899 contract with the publisher John Stark paid him a royalty of one cent on every copy sold."
+}

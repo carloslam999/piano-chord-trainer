@@ -1,0 +1,133 @@
+{
+  "id": "bach-invention-1",
+  "title": "Invention No. 1 in C major",
+  "titleHtml": "Invention No. 1 in <em>C major</em>",
+  "composer": "Johann Sebastian Bach",
+  "eyebrow": "Johann Sebastian Bach · Two-Part Invention, BWV 772, 1723",
+  "tempo": "Moderato",
+  "difficulty": 2,
+  "era": "Baroque",
+  "mood": "Playful",
+  "minutes": 1.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Bach's left hand",
+  "repeatsOut": false,
+  "startTempo": 100,
+  "blurb": "Two melodies chase each other, one in each hand, built from one short eight-note idea. The chords here are the harmony the two lines suggest, a great way to hear how counterpoint works.",
+  "symmap": {
+    "Cmaj7": [
+      "C",
+      "I"
+    ],
+    "Dm7/C": [
+      "Dm",
+      "ii"
+    ],
+    "Em7": [
+      "Em",
+      "iii"
+    ],
+    "Bm7♭5/A": [
+      "Dm/A",
+      "ii⁶₄"
+    ],
+    "Am7/C": [
+      "Am/C",
+      "vi⁶"
+    ],
+    "D7": [
+      "D7",
+      "V⁷/V"
+    ],
+    "Am7/E": [
+      "C/E",
+      "I⁶"
+    ],
+    "Em7/G": [
+      "A7/G",
+      "V⁴₂/ii"
+    ],
+    "Gm7/F": [
+      "Dm/F",
+      "ii⁶"
+    ],
+    "Dm7": [
+      "Dm",
+      "ii"
+    ],
+    "E7/B": [
+      "E7/B",
+      "V⁴₃/vi"
+    ],
+    "Am7": [
+      "Am",
+      "vi"
+    ],
+    "Em/B": [
+      "G/B",
+      "V⁶"
+    ],
+    "Bm7♭5": [
+      "G7/B",
+      "V⁶₅"
+    ],
+    "Em7/D": [
+      "G7/D",
+      "V⁴₃"
+    ],
+    "G7/D": [
+      "G7/D",
+      "V⁴₃"
+    ]
+  },
+  "addChords": {
+    "Dm": [
+      "D",
+      "F",
+      "A"
+    ],
+    "A7": [
+      "A",
+      "C♯",
+      "E",
+      "G"
+    ],
+    "C7": [
+      "C",
+      "E",
+      "G",
+      "B♭"
+    ]
+  },
+  "tips": [
+    "<b>Each hand plays its own melody.</b> There are no chords to grab: the chord names show the harmony the two lines make together. Learn each hand alone first.",
+    "<b>Bar 1 holds the whole idea.</b> The right hand plays an eight-note motif and the left hand copies it half a bar later. Spot it every time it comes back, sometimes upside down.",
+    "<b>The music travels.</b> It reaches G major at bar 7, A minor at bar 14 (with E7 just before), then works its way home to C in bar 22.",
+    "<b>Count four steady beats</b> and keep the sixteenth notes even. Play slowly with no pedal so both lines stay clear."
+  ],
+  "fact": "Bach first wrote the Inventions in a keyboard notebook for his eldest son, Wilhelm Friedemann. In his 1723 fair copy he wrote that they should teach a singing style of playing.",
+  "barChords": {
+    "11": [
+      [
+        "Dm/F",
+        "ii⁶",
+        0,
+        4
+      ],
+      [
+        "A7",
+        "V⁷/ii",
+        4,
+        4
+      ]
+    ],
+    "18": [
+      [
+        "C7",
+        "V⁷/IV",
+        0,
+        8
+      ]
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "kuhlau-sonatina-op20-1",
+  "title": "Sonatina in C major, Op. 20 No. 1",
+  "titleHtml": "Sonatina in <em>C major</em>, Op. 20 No. 1",
+  "composer": "Friedrich Kuhlau",
+  "eyebrow": "Friedrich Kuhlau · Three Sonatinas, Op. 20 No. 1, 1st movement, 1820",
+  "tempo": "Allegro",
+  "difficulty": 2,
+  "era": "Classical",
+  "mood": "Playful",
+  "minutes": 2.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Kuhlau's left hand",
+  "repeatsOut": false,
+  "startTempo": 150,
+  "blurb": "A cheerful sonatina that is a real sonata in miniature: a bold opening in C, a gentle second tune in G and a stormy C minor moment. Mostly C, G7 and D7.",
+  "symmap": {
+    "G7sus/D": [
+      "G7/D",
+      "V⁴₃"
+    ],
+    "G7/D": [
+      "G7/D",
+      "V⁴₃"
+    ],
+    "G7/B": [
+      "G7/B",
+      "V⁶₅"
+    ],
+    "D/F♯": [
+      "D7/F♯",
+      "V⁶₅/V"
+    ],
+    "D7/F♯": [
+      "D7/F♯",
+      "V⁶₅/V"
+    ],
+    "D7": [
+      "D7",
+      "V⁷/V"
+    ],
+    "Dm": [
+      "D7",
+      "V⁷/V"
+    ],
+    "Em7/D": [
+      "D7",
+      "V⁷/V"
+    ],
+    "Am7/G": [
+      "G",
+      "V"
+    ],
+    "Em7/G": [
+      "G",
+      "V"
+    ],
+    "C°/G♭": [
+      "F♯°7",
+      "vii°⁷/V"
+    ],
+    "F7/C": [
+      "Cm",
+      "i"
+    ],
+    "Dm7/C": [
+      "C",
+      "I"
+    ],
+    "A♭": [
+      "A♭",
+      "♭VI"
+    ]
+  },
+  "addChords": {
+    "F♯°7": [
+      "F♯",
+      "A",
+      "C",
+      "E♭"
+    ]
+  },
+  "tips": [
+    "<b>Bars 1 to 12 are the main theme</b> over a steady left-hand pattern on C and G7. Loop them until the left hand runs on its own.",
+    "<b>Bars 13 to 16 turn to C minor</b> with fast triplets in the right hand. Practise them slowly with Block chords first.",
+    "<b>The second tune starts in bar 17 in G major,</b> marked dolce (sweetly). Bars 32 to 49 develop the ideas, with a dark A♭ chord in bar 39, and bar 50 brings the opening back.",
+    "<b>Count four beats in a bar</b> and keep the eighth notes even. The scale runs near the end (bars 73 to 78) need a relaxed hand."
+  ],
+  "fact": "Kuhlau visited Beethoven near Vienna in 1825. After a merry evening, Beethoven wrote him a joke canon on his name: “Kühl, nicht lau” (cool, not lukewarm).",
+  "barChords": {
+    "72": [
+      [
+        "C/G",
+        "I⁶₄",
+        0,
+        4
+      ],
+      [
+        "G",
+        "V",
+        4,
+        4
+      ]
+    ]
+  }
+}
