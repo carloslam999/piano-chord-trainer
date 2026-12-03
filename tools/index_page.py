@@ -4,7 +4,7 @@ COMPOSER_SHORT = lambda c: c.split()[-1]
 cards = []
 for s in SONGS:
     L = s['lib']
-    cards.append(dict(id=s['id'], file=s['file'], title=s['title'], composer=s['composer'], short=COMPOSER_SHORT(s['composer']),
+    cards.append(dict(id=s['id'], file=s['file'], title=s['title'], composer=s['composer'], short='Traditional' if L['era'] == 'Traditional' else COMPOSER_SHORT(s['composer']),
                       key=s['facts'][0], time=s['facts'][1], bars=s['facts'][2], blurb=s['blurb'], chords=first_chords(s['data'], 4),
                       level=L['difficulty'], era=L['era'], mood=L['mood'], minutes=L['minutes']))
 cards.sort(key=lambda c: (c['level'], c['minutes']))
