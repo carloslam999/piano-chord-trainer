@@ -1,0 +1,85 @@
+{
+  "units": [
+    {
+      "id": "keys", "title": "Meet the keyboard", "emoji": "👋", "color": "mint",
+      "lessons": [
+        { "id": "k1", "title": "Find your way", "teaches": [],
+          "steps": [
+            { "t": "free", "title": "Say hello to the piano", "text": "Every key makes a sound. Play any six notes.", "count": 6 },
+            { "t": "info", "title": "Look at the black keys", "text": "They come in little groups: two, then three, then two again. They are your map.", "notes": [49, 51, 61, 63], "alt": [54, 56, 58, 66, 68, 70] },
+            { "t": "note", "pc": "C", "hint": true, "title": "This is C", "text": "C sits just left of the two black keys. Play the glowing key." },
+            { "t": "note", "pc": "C", "hint": false, "title": "Find another C", "text": "There is a C left of every pair of black keys. Play any of them." },
+            { "t": "note", "pc": "E", "hint": true, "title": "Skip a key: E", "text": "From C, skip one white key. That is E." },
+            { "t": "note", "pc": "G", "hint": true, "title": "Skip again: G", "text": "From E, skip one more white key. That is G." },
+            { "t": "info", "title": "C, E and G", "text": "Three notes, each one a skip apart. Played together they make your first chord. Next lesson!", "notes": [48, 52, 55], "play": true }
+          ] }
+      ]
+    },
+    {
+      "id": "c", "title": "Your first chord", "emoji": "🌱", "color": "sun",
+      "lessons": [
+        { "id": "c1", "title": "The C chord", "teaches": ["C"],
+          "steps": [
+            { "t": "meet", "chord": "C", "title": "Play C, E and G", "text": "Press them together, or one after another. Both count." },
+            { "t": "find", "chord": "C", "title": "Now without the glow", "text": "Play the C chord. Start on any C." },
+            { "t": "meet", "chord": "C", "shape": [52, 55, 60], "title": "Same chord, new shape", "text": "E, G and C on top. The order changed, but it still sounds like C." },
+            { "t": "switch", "seq": ["C", "C", "C", "C"], "title": "Four in a row", "text": "Play C four times. Let go between each one." },
+            { "t": "song", "song": "frere-jacques", "from": 1, "to": 8, "title": "Your first song", "text": "The tune plays. You play C when each block reaches the line. The music waits for you." }
+          ] }
+      ]
+    },
+    {
+      "id": "g", "title": "Hello, G", "emoji": "🌤️", "color": "cobalt",
+      "lessons": [
+        { "id": "g1", "title": "The G chord", "teaches": ["G"],
+          "steps": [
+            { "t": "meet", "chord": "G", "title": "G, B and D", "text": "The same skip-a-key pattern, starting on G." },
+            { "t": "find", "chord": "G", "title": "Find G on your own", "text": "Start on any G and skip, skip." },
+            { "t": "ear", "answer": "G", "choices": ["C", "G"], "title": "Which one did you hear?", "text": "Listen, then tap the chord." },
+            { "t": "ear", "answer": "C", "choices": ["C", "G"], "title": "And this one?", "text": "C feels like home. G feels like it wants to go somewhere." },
+            { "t": "switch", "seq": ["C", "G", "C", "G", "C"], "title": "Switch it up", "text": "C, G, C, G, C. Keep your hand light and slide." },
+            { "t": "song", "song": "mary-had-a-little-lamb", "from": 1, "to": 8, "title": "Mary Had a Little Lamb", "text": "Only C and G. Play each block as it lands." }
+          ] },
+        { "id": "g2", "title": "G7, the come-home chord", "teaches": ["G7"],
+          "steps": [
+            { "t": "info", "title": "Add one note", "text": "Put F on top of G and you get G7. Listen how it pulls back to C.", "notes": [55, 59, 62, 65], "then": [48, 52, 55], "play": true },
+            { "t": "meet", "chord": "G7", "title": "Play G7", "text": "G, B, D and F. Four notes this time." },
+            { "t": "find", "chord": "G7", "title": "G7 on your own", "text": "G chord, plus the F above it." },
+            { "t": "ear", "answer": "G7", "choices": ["C", "G7"], "title": "Home or away?", "text": "Tap the chord you hear." },
+            { "t": "switch", "seq": ["C", "G7", "C", "G7", "C"], "title": "Away and home", "text": "C, G7, C, G7, C." },
+            { "t": "song", "song": "ode-to-joy", "from": 1, "to": 8, "title": "Ode to Joy", "text": "Beethoven's famous tune, with your C and G." }
+          ] }
+      ]
+    },
+    {
+      "id": "f", "title": "F makes three", "emoji": "🌈", "color": "coral",
+      "lessons": [
+        { "id": "f1", "title": "The F chord", "teaches": ["F"],
+          "steps": [
+            { "t": "meet", "chord": "F", "title": "F, A and C", "text": "F sits just left of the three black keys." },
+            { "t": "find", "chord": "F", "title": "Find F", "text": "Start on F, then skip, skip." },
+            { "t": "ear", "answer": "F", "choices": ["C", "F", "G"], "title": "Which chord?", "text": "You know three now. Listen closely." },
+            { "t": "switch", "seq": ["C", "F", "C", "F"], "title": "C and F", "text": "Your thumb can stay on C for both." },
+            { "t": "switch", "seq": ["C", "F", "G", "C"], "title": "The big three", "text": "C, F, G, C. Thousands of songs use just these." },
+            { "t": "song", "song": "twinkle-twinkle", "from": 1, "to": 4, "title": "Twinkle, Twinkle", "text": "The first line. Watch for the quick changes." }
+          ] },
+        { "id": "f2", "title": "Three chords, lots of songs", "teaches": ["F", "G", "C"],
+          "steps": [
+            { "t": "ear", "answer": "G", "choices": ["C", "F", "G"], "title": "Warm-up: which chord?", "text": "Listen, then tap." },
+            { "t": "ear", "answer": "F", "choices": ["C", "F", "G"], "title": "One more", "text": "Listen, then tap." },
+            { "t": "switch", "seq": ["F", "C", "G", "C"], "title": "Mix them up", "text": "F, C, G, C." },
+            { "t": "song", "song": "twinkle-twinkle", "from": 1, "to": 12, "title": "The whole of Twinkle", "text": "All twelve bars. Flow with it." }
+          ] },
+        { "id": "f3", "title": "Bonus: Jingle Bells", "teaches": [],
+          "steps": [
+            { "t": "switch", "seq": ["C", "F", "C", "G7", "C"], "title": "Get ready", "text": "The chorus uses C, F and G7." },
+            { "t": "song", "song": "jingle-bells", "from": 17, "to": 32, "title": "Jingle all the way", "text": "The chorus, sixteen bars. Have fun!" }
+          ] }
+      ]
+    }
+  ],
+  "soon": [
+    { "title": "Minor colours", "emoji": "🌙", "chords": "Am and E", "songs": "Greensleeves" },
+    { "title": "D and B♭", "emoji": "✨", "chords": "D and B♭", "songs": "Amazing Grace, Auld Lang Syne" }
+  ]
+}

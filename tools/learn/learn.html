@@ -1,0 +1,75 @@
+<div class="lr-wrap" id="home">
+  <nav class="lr-bar">
+    <a class="lr-logo" href="./"><i aria-hidden="true"><b></b><b></b><b></b></i>Piano Chord Trainer</a>
+    <span class="lr-bar-r">
+      <a class="lr-pill" href="./">Pieces</a>
+      <button class="lr-pill" id="themeBtn" type="button" aria-label="Switch to dark mode">☾ Dark</button>
+      <button class="lr-pill lr-more" id="moreBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="More options">⋯</button>
+      <span class="lr-menu" id="moreMenu" hidden>
+        <label><input type="checkbox" id="optNames"> Show note names on keys</label>
+        <a id="fbLink" href="#" target="_blank" rel="noopener">Tell me what you think</a>
+        <button type="button" id="resetBtn">Reset my progress</button>
+      </span>
+    </span>
+  </nav>
+
+  <header class="lr-hero">
+    <div>
+      <p class="lr-eyebrow">Learn <span class="lr-beta">beta</span></p>
+      <h1>Learn chords, then <em>play real songs</em>.</h1>
+      <p class="lr-sub">Two-minute lessons. No sign-up. Your progress stays in this browser.</p>
+      <div class="lr-cta">
+        <button class="lr-btn lr-btn-go" id="continueBtn" type="button">Start</button>
+        <span class="lr-chip" id="streakChip" title="Days in a row with a lesson">🔥 <b id="streakN">0</b> day streak</span>
+        <span class="lr-chip" id="starChip" title="Stars earned">⭐ <b id="starN">0</b></span>
+      </div>
+    </div>
+    <aside class="lr-unlocked" id="unlocked" aria-live="polite"></aside>
+  </header>
+
+  <ol class="lr-path" id="path"></ol>
+
+  <section class="lr-how">
+    <h2>Play it your way</h2>
+    <ul>
+      <li><b>Tap or click</b> the keys on screen.</li>
+      <li><b>Computer keys:</b> A S D F G H J K are the white keys, W E T Y U the black ones. Z and X move an octave.</li>
+      <li><b>MIDI keyboard:</b> plug it in and press <button class="lr-link" id="midiBtn" type="button">connect</button> (Chrome, Edge, Opera).</li>
+    </ul>
+  </section>
+</div>
+
+<section class="lr-lesson" id="lesson" hidden aria-label="Lesson">
+  <div class="lr-lesson-top">
+    <button class="lr-x" id="closeBtn" type="button" aria-label="Leave the lesson">✕</button>
+    <div class="lr-progress" role="progressbar" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="100"><i id="progressFill"></i></div>
+    <span class="lr-combo" id="combo" hidden></span>
+    <span class="lr-midi" id="midiChip" hidden>🎹</span>
+  </div>
+  <div class="lr-stage" id="stage">
+    <h2 id="stepTitle"></h2>
+    <p id="stepText"></p>
+    <div class="lr-visual" id="visual"></div>
+    <p class="lr-feedback" id="feedback" aria-live="polite"></p>
+    <div class="lr-actions" id="actions"></div>
+  </div>
+  <div class="lr-kb-wrap">
+    <canvas class="lr-lane" id="lane" hidden aria-hidden="true"></canvas>
+    <div class="lr-kb" id="kb" aria-label="Piano keyboard"></div>
+    <p class="lr-kb-hint" id="kbHint">Tap the keys, use your computer keys (A to K), or a MIDI keyboard.</p>
+  </div>
+</section>
+
+<section class="lr-done" id="done" hidden aria-label="Lesson complete">
+  <div class="lr-done-card">
+    <div class="lr-stars" id="doneStars" aria-label=""></div>
+    <h2 id="doneTitle">Lesson complete!</h2>
+    <p id="doneText"></p>
+    <div class="lr-done-unlock" id="doneUnlock"></div>
+    <div class="lr-actions">
+      <button class="lr-btn lr-btn-go" id="nextBtn" type="button">Next lesson</button>
+      <button class="lr-btn" id="homeBtn" type="button">Back to the path</button>
+    </div>
+  </div>
+</section>
+<div class="lr-burst" id="burst" aria-hidden="true"></div>

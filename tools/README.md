@@ -38,3 +38,13 @@ python3 import_midi.py src/new/fur-elise.mid src/new/fur-elise.ly out.json --sho
 ```
 
 Add `--key=major` or `--key=minor` when the key signature is ambiguous (Gymnopédie No. 1 is D major, the Moonlight Sonata is C♯ minor). Check the printed chord list, then add the piece to `PIECES` in `songs_extra.py` with its text, level, era and mood. `symmap` there corrects individual chord names.
+
+## The Learn (beta) page
+
+`learn.html` is built by `tools/learn_page.py` from the files in `tools/learn/`:
+
+- `course.json`: units, lessons and steps. Step types: `info`, `free`, `note`, `meet`, `find`, `ear`, `switch`, `song` (a song moment: `song` id plus `from`/`to` bar numbers; the melody plays and waits for the learner's chords).
+- `learn.js`, `learn.css`, `learn.html`: the page itself. Colours come from `theme.py`, so it matches the song pages.
+
+A lesson's `teaches` list decides which songs unlock: a piece unlocks once every chord in it (reduced to its triad, so G7 counts as G) has been taught.
+Progress lives in the browser's `localStorage` under `pct-learn`.

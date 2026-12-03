@@ -36,6 +36,11 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -.02em; }
 .back, .themebtn { font: inherit; font-size: 13px; font-weight: 700; color: var(--ink); background: var(--surface); border: 2px solid var(--edge); border-radius: 999px; padding: 4px 12px; box-shadow: 2px 2px 0 var(--shadow-ink); text-decoration: none; cursor: pointer; }
 .themebtn { padding: 4px 10px; }
 .back, .themebtn { white-space: nowrap; }
+.learn-pill { font-size: 13px; font-weight: 700; text-decoration: none; padding: 4px 11px; border-radius: 999px; border: 2px solid var(--edge); background: var(--sun); color: #14151C; box-shadow: 2px 2px 0 var(--shadow-ink); white-space: nowrap; }
+.learn-pill span { font-size: 10px; text-transform: uppercase; letter-spacing: .05em; opacity: .7; }
+.learn-pill:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--shadow-ink); }
+@media (max-width: 600px) { .learn-pill { padding: 4px 9px; font-size: 12px; } .learn-pill span { display: none; } }
+@media (max-width: 480px) { .sitebar .logo { font-size: 0; gap: 0; } }   /* icon only, so the buttons fit */
 @media (max-width: 600px) { .logo { font-size: 15px; } .back, .themebtn { padding: 4px 9px; font-size: 12px; } .sitebar-r { gap: 6px; } }
 .back:hover, .themebtn:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--shadow-ink); }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -73,7 +78,7 @@ body = body.replace('<div class="top-row"><div class="eyebrow" id="songEyebrow">
 assert '<header class="top">' in body
 body = body.replace('<header class="top">',
     '<nav class="sitebar"><a class="logo" href="./"><i aria-hidden="true"><b></b><b></b><b></b></i>Piano Chord Trainer</a>'
-    '<span class="sitebar-r"><button class="themebtn" id="themeBtn" type="button" aria-label="Switch to dark mode">☾ Dark</button><!--BACK--></span></nav>\n  <header class="top">', 1)
+    '<span class="sitebar-r"><a class="learn-pill" href="learn.html">Learn <span>beta</span></a><button class="themebtn" id="themeBtn" type="button" aria-label="Switch to dark mode">☾ Dark</button><!--BACK--></span></nav>\n  <header class="top">', 1)
 assert '<div class="meta" id="songMeta"></div>' in body
 body = body.replace('<div class="meta" id="songMeta"></div>', '<div class="meta" id="songMeta"></div>\n    <div class="badges" id="songBadges"></div>', 1)
 body = body.replace('style="background:var(--chord)"', 'style="background:var(--roll-chord)"')

@@ -56,11 +56,14 @@ a { color: inherit; }
 .logo { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 800; font-size: 19px; text-decoration: none; letter-spacing: -.01em; }
 .logo i { display: inline-grid; grid-template-columns: repeat(3, 7px); gap: 2px; height: 26px; padding: 3px; border: 2px solid var(--edge); border-radius: 6px; background: var(--card); }
 .logo i b { background: var(--ink); border-radius: 0 0 2px 2px; height: 60%; } .logo i b:nth-child(2) { background: var(--cobalt); height: 100%; border-radius: 2px; }
-.bar nav { display: flex; gap: 6px; flex-wrap: wrap; }
+.bar nav { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
 .pill-link { font-size: 14px; font-weight: 600; text-decoration: none; padding: 6px 12px; border-radius: 999px; border: 2px solid transparent; }
 .pill-link:hover { border-color: var(--edge); }
+.learn-pill { font-size: 13px; font-weight: 700; text-decoration: none; padding: 4px 11px; border-radius: 999px; border: 2px solid var(--edge); background: var(--sun); color: #14151C; box-shadow: 2px 2px 0 var(--shadow-ink); white-space: nowrap; }
+.learn-pill span { font-size: 10px; text-transform: uppercase; letter-spacing: .05em; opacity: .7; }
+.learn-pill:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--shadow-ink); }
 .themebtn { font: inherit; font-size: 13px; font-weight: 700; color: var(--ink); background: var(--card); border: 2px solid var(--edge); border-radius: 999px; padding: 4px 11px; box-shadow: 2px 2px 0 var(--shadow-ink); cursor: pointer; }
-@media (max-width: 640px) { .bar nav .pill-link { display: none; } .stage canvas { height: 260px; } }
+@media (max-width: 640px) { .bar nav .pill-link { display: none; } .bar nav { flex-wrap: nowrap; flex: none; } .bar .themebtn { white-space: nowrap; } .learn-pill span { display: none; } .stage canvas { height: 260px; } }
 
 /* hero */
 .hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 36px; align-items: center; padding-block: 18px 44px; }
@@ -145,7 +148,7 @@ footer a { color: var(--cobalt); font-weight: 600; }
 <div class="wrap">
   <header class="bar">
     <a class="logo" href="./"><i aria-hidden="true"><b></b><b></b><b></b></i>Piano Chord Trainer</a>
-    <nav><button class="themebtn" id="themeBtn" type="button" aria-label="Switch to dark mode">☾ Dark</button><a class="pill-link" href="#pieces">Pieces</a><a class="pill-link" href="#how">How it works</a><a class="pill-link" href="https://github.com/carloslam999/piano-chord-trainer/issues/new" target="_blank" rel="noopener">Request a piece</a></nav>
+    <nav><a class="learn-pill" href="learn.html">Learn <span>beta</span></a><button class="themebtn" id="themeBtn" type="button" aria-label="Switch to dark mode">☾ Dark</button><a class="pill-link" href="#pieces">Pieces</a><a class="pill-link" href="#how">How it works</a><a class="pill-link" href="https://github.com/carloslam999/piano-chord-trainer/issues/new" target="_blank" rel="noopener">Request a piece</a></nav>
   </header>
 
   <section class="hero">

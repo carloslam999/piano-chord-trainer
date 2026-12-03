@@ -185,11 +185,12 @@ for s in SONGS:
 
 # ---------------- library page ----------------
 exec(open(f'{SP}/index_page.py').read())
+exec(open(f'{SP}/learn_page.py').read())   # the Learn (beta) page
 print('built', [s['id'] for s in SONGS], {f: os.path.getsize(f'{OUT}/site/{f}') for f in ['index.html', 'assets/trainer.js', 'assets/trainer.css', 'songs/nocturne-op9-no2.js', 'songs/clair-de-lune.js']})
 
 # ---------------- public copy only: robots.txt and sitemap.xml for search engines ----------------
 if PUBLIC:
-    urls = [SITE] + [SITE + s['file'][:-5] for s in SONGS]
+    urls = [SITE, SITE + 'learn'] + [SITE + s['file'][:-5] for s in SONGS]
     open(f'{OUT}/site/robots.txt', 'w').write(f'User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n')
     open(f'{OUT}/site/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
