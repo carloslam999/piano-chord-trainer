@@ -1,0 +1,25 @@
+{
+  "id": "ode-to-joy",
+  "title": "Ode to Joy",
+  "titleHtml": "Ode to <em>Joy</em>",
+  "composer": "Ludwig van Beethoven",
+  "eyebrow": "Ludwig van Beethoven · Symphony No. 9, Op. 125, 1824",
+  "tempo": "Allegro",
+  "difficulty": 1,
+  "era": "Classical",
+  "mood": "Playful",
+  "minutes": 1,
+  "defaultStyle": "orig",
+  "leftHandName": "Simple chords",
+  "repeatsOut": false,
+  "startTempo": 140,
+  "blurb": "Beethoven’s great tune, made of simple steps up and down the scale. The left hand only needs C and G.",
+  "tips": [
+    "<b>The tune moves almost only by step.</b> Keep your right hand in one place, thumb on C, and let each finger take a note.",
+    "<b>Bars 1 to 4 and 5 to 8 differ only at the end:</b> bar 4 stops on D, bar 8 comes home to C.",
+    "<b>Bars 9 to 12 are the middle part,</b> with quick eighth notes and a drop to the low G in bar 12. Then bars 13 to 16 repeat bars 5 to 8.",
+    "<b>Watch the dotted notes in bars 4, 8 and 16:</b> a long note, a short one, then a half note."
+  ],
+  "fact": "This melody is the official anthem of the European Union. It is played without words, because the original poem by Schiller is in German.",
+  "credits": "Melody from Beethoven’s Symphony No. 9 (1824), public domain. This simple two-hand arrangement was written for this site and is free to use. Sound is a synthesised piano made in your browser."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "happy-birthday",
+  "title": "Happy Birthday to You",
+  "titleHtml": "Happy Birthday <em>to You</em>",
+  "composer": "Patty and Mildred Hill",
+  "eyebrow": "Patty and Mildred Hill · Melody of “Good Morning to All”, 1893",
+  "tempo": "Moderato",
+  "difficulty": 1,
+  "era": "Traditional",
+  "mood": "Playful",
+  "minutes": 0.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Simple chords",
+  "repeatsOut": false,
+  "startTempo": 130,
+  "blurb": "The song everyone sings at least once a year. A short, happy waltz with three chords: C, F and G7.",
+  "tips": [
+    "<b>It starts with a short pickup.</b> “Hap-py” comes before bar 1: a longer note then a very short one. Count “1, 2” silently and come in on 3.",
+    "<b>The left hand plays oom-pah-pah:</b> the low note on beat 1, then the chord on beats 2 and 3.",
+    "<b>Bar 5 has the big jump</b> up to the high G. Look ahead and move your right hand early.",
+    "<b>Only three chords:</b> C, G7 and F. F comes once, in bar 6. Bar 7 changes from C to G7 on beat 3."
+  ],
+  "symmap": {
+    "Am7/C": [
+      "C",
+      "I"
+    ]
+  },
+  "fact": "The tune first appeared in 1893 as “Good Morning to All”, a song the Hill sisters wrote for young children in their Kentucky kindergarten.",
+  "credits": "Melody by Patty and Mildred Hill (1893), public domain. This simple two-hand arrangement was written for this site and is free to use. Sound is a synthesised piano made in your browser."
+}

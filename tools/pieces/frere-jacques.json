@@ -1,0 +1,25 @@
+{
+  "id": "frere-jacques",
+  "title": "Frère Jacques",
+  "titleHtml": "Frère <em>Jacques</em>",
+  "composer": "Traditional",
+  "eyebrow": "Traditional · French round, 18th century",
+  "tempo": "Moderato",
+  "difficulty": 1,
+  "era": "Traditional",
+  "mood": "Playful",
+  "minutes": 0.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Simple chords",
+  "repeatsOut": false,
+  "startTempo": 130,
+  "blurb": "The famous round “Are you sleeping, Brother John?”. The whole song fits over one chord, C, so you can focus on the tune.",
+  "tips": [
+    "<b>The left hand plays C all the way through.</b> Because it is a round, every line fits over the same chord.",
+    "<b>Every bar comes twice.</b> Bars 1 and 2 are the same, then 3 and 4, 5 and 6, 7 and 8.",
+    "<b>Bars 5 and 6 are the quick part:</b> four short notes, then two longer ones. Count “1-and, 2-and”.",
+    "<b>Try it as a round with a friend.</b> The second player starts at bar 1 when the first reaches bar 3."
+  ],
+  "fact": "Gustav Mahler turned this tune into a slow funeral march in a minor key for the third movement of his Symphony No. 1.",
+  "credits": "Melody: traditional, public domain. This simple two-hand arrangement was written for this site and is free to use. Sound is a synthesised piano made in your browser."
+}

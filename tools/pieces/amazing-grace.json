@@ -1,0 +1,38 @@
+{
+  "id": "amazing-grace",
+  "title": "Amazing Grace",
+  "titleHtml": "Amazing <em>Grace</em>",
+  "composer": "Traditional",
+  "eyebrow": "Traditional · Tune “New Britain”, words by John Newton, 1779",
+  "tempo": "Slowly",
+  "difficulty": 1,
+  "era": "Traditional",
+  "mood": "Calm",
+  "minutes": 1.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Simple chords",
+  "repeatsOut": false,
+  "startTempo": 110,
+  "blurb": "A slow, singing hymn in three beats. The left hand needs only G, C and D, the three main chords of G major.",
+  "tips": [
+    "<b>It starts with one pickup note,</b> a D on beat 3. Count “1, 2” silently, then play.",
+    "<b>Three chords do all the work:</b> G, C and D. C comes in bars 3 and 10, D in bars 7 and 13.",
+    "<b>Bar 7 reaches the high D,</b> the top of the tune. Stretch your hand or move it up a little in bar 6.",
+    "<b>Let the long notes sing.</b> Most bars are a half note and a quarter. Hold the half note for its full two beats."
+  ],
+  "symmap": {
+    "Bm7/D": [
+      "D",
+      "V"
+    ]
+  },
+  "addChords": {
+    "D": [
+      "D",
+      "F♯",
+      "A"
+    ]
+  },
+  "fact": "John Newton, who wrote the words, had worked on slave ships before he became a clergyman. The words were only paired with the tune “New Britain” in 1835.",
+  "credits": "Melody: the traditional hymn tune “New Britain”, public domain. This simple two-hand arrangement was written for this site and is free to use. Sound is a synthesised piano made in your browser."
+}

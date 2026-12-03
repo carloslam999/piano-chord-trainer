@@ -1,0 +1,25 @@
+{
+  "id": "when-the-saints",
+  "title": "When the Saints Go Marching In",
+  "titleHtml": "When the Saints <em>Go Marching In</em>",
+  "composer": "Traditional",
+  "eyebrow": "Traditional · American spiritual",
+  "tempo": "Brightly",
+  "difficulty": 1,
+  "era": "Traditional",
+  "mood": "Playful",
+  "minutes": 1,
+  "defaultStyle": "orig",
+  "leftHandName": "Simple chords",
+  "repeatsOut": false,
+  "startTempo": 150,
+  "blurb": "A happy marching tune with long held notes. The right hand stays on C, E, F and G for most of it; the left hand plays C, F and G7.",
+  "tips": [
+    "<b>It starts with a three-note pickup:</b> C, E, F on beats 2, 3 and 4. Count “1” silently, then play.",
+    "<b>Hold the long G’s for four full beats</b> (bars 1 and 3), then rest on beat 1 before the next “Oh when the”.",
+    "<b>The left hand changes chord only a few times:</b> G7 in bars 7 and 8, F in bars 11 and 12, then G7 again in bar 14.",
+    "<b>Keep the beat steady and bouncy,</b> like a marching band. A steady left hand makes the long notes easy."
+  ],
+  "fact": "It began as a gospel song. Louis Armstrong’s 1938 recording helped make it one of the best-known jazz tunes in the world.",
+  "credits": "Melody: traditional, public domain. This simple two-hand arrangement was written for this site and is free to use. Sound is a synthesised piano made in your browser."
+}

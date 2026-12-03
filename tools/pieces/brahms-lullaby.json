@@ -1,0 +1,25 @@
+{
+  "id": "brahms-lullaby",
+  "title": "Brahms' Lullaby",
+  "titleHtml": "Brahms' <em>Lullaby</em>",
+  "composer": "Johannes Brahms",
+  "eyebrow": "Johannes Brahms · Wiegenlied, Op. 49 No. 4, 1868",
+  "tempo": "Gently",
+  "difficulty": 1,
+  "era": "Romantic",
+  "mood": "Dreamy",
+  "minutes": 1.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Simple chords",
+  "repeatsOut": false,
+  "startTempo": 100,
+  "blurb": "The world’s best-known lullaby: a rocking tune over a gentle oom-pah-pah. Only three chords, C, F and G7.",
+  "tips": [
+    "<b>It starts with a pickup of two short notes</b> on beat 3. Count “1, 2” in your head and come in on “3”.",
+    "<b>The left hand rocks:</b> a low note on beat 1, then the chord twice. Keep it soft so the tune sings.",
+    "<b>Bars 3 to 7 sit on G7</b> while the tune wanders. Bar 8 comes home to C.",
+    "<b>Bars 13 to 16 repeat bars 9 to 12</b> with a new ending. Learn one and you know both."
+  ],
+  "fact": "Brahms wrote it in 1868 for his friend Bertha Faber when her second son was born. The piano part hints at a love song she used to sing to him years before.",
+  "credits": "Melody by Johannes Brahms (1868), public domain. This simple two-hand arrangement was written for this site and is free to use. Sound is a synthesised piano made in your browser."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "auld-lang-syne",
+  "title": "Auld Lang Syne",
+  "titleHtml": "Auld Lang <em>Syne</em>",
+  "composer": "Traditional",
+  "eyebrow": "Traditional · Scottish song, words by Robert Burns, 1788",
+  "tempo": "Moderately",
+  "difficulty": 1,
+  "era": "Traditional",
+  "mood": "Melancholy",
+  "minutes": 1.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Simple chords",
+  "repeatsOut": false,
+  "startTempo": 110,
+  "blurb": "The New Year’s Eve song, warm and a little nostalgic. Four chords in F major: F, C, B♭ and C7.",
+  "tips": [
+    "<b>It starts with a pickup:</b> one C on beat 4. Count “1, 2, 3” and come in on “4”.",
+    "<b>The long-short rhythm</b> (a dotted quarter, then an eighth) starts almost every bar. Keep the short note light.",
+    "<b>B♭ is the only black key.</b> The left hand plays it as a chord in bars 4, 7, 12 and 15.",
+    "<b>Bars 9 to 16 are the chorus.</b> It ends exactly like the verse, so bars 13 to 16 match bars 5 to 8."
+  ],
+  "fact": "The title is Scots for “old long since”, or “days gone by”. Burns sent the song to a collection in 1788, saying he had taken it down from an old man’s singing.",
+  "credits": "Melody: traditional Scottish, public domain; words by Robert Burns. This simple two-hand arrangement was written for this site and is free to use. Sound is a synthesised piano made in your browser."
+}

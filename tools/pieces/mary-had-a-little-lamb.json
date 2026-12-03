@@ -1,0 +1,25 @@
+{
+  "id": "mary-had-a-little-lamb",
+  "title": "Mary Had a Little Lamb",
+  "titleHtml": "Mary Had a <em>Little Lamb</em>",
+  "composer": "Lowell Mason",
+  "eyebrow": "Lowell Mason · Tune for Sarah Josepha Hale’s 1830 poem",
+  "tempo": "Moderato",
+  "difficulty": 1,
+  "era": "Traditional",
+  "mood": "Playful",
+  "minutes": 0.5,
+  "defaultStyle": "orig",
+  "leftHandName": "Simple chords",
+  "repeatsOut": false,
+  "startTempo": 140,
+  "blurb": "A tiny tune that uses only four notes in the right hand and two chords in the left: C and G. A perfect very first piece.",
+  "tips": [
+    "<b>The right hand uses just three keys at first:</b> E, D and C. Only bar 4 reaches up to G.",
+    "<b>The left hand has only two chords.</b> C almost everywhere, and G in bars 3 and 7.",
+    "<b>Bars 5 to 8 start like bars 1 to 4</b> but end back home on C. Learn the first four bars and you nearly know it all.",
+    "<b>Count “1, 2, 3, 4” in every bar.</b> The last C in bar 8 lasts all four beats."
+  ],
+  "fact": "In 1877 Thomas Edison recited “Mary had a little lamb” into his new phonograph. It was one of the first recordings of a human voice ever played back.",
+  "credits": "Melody by Lowell Mason (1830s), public domain. This simple two-hand arrangement was written for this site and is free to use. Sound is a synthesised piano made in your browser."
+}

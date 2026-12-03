@@ -1,0 +1,25 @@
+{
+  "id": "twinkle-twinkle",
+  "title": "Twinkle, Twinkle, Little Star",
+  "titleHtml": "Twinkle, Twinkle, <em>Little Star</em>",
+  "composer": "Traditional",
+  "eyebrow": "Traditional · French tune “Ah! vous dirai-je, maman”, 1761",
+  "tempo": "Moderato",
+  "difficulty": 1,
+  "era": "Traditional",
+  "mood": "Calm",
+  "minutes": 1,
+  "defaultStyle": "orig",
+  "leftHandName": "Simple chords",
+  "repeatsOut": false,
+  "startTempo": 140,
+  "blurb": "The first tune many people ever play. The right hand stays near middle C and the left hand needs only three chords: C, F and G.",
+  "tips": [
+    "<b>Start with the right hand alone.</b> Put your thumb on middle C. The tune climbs to A in bar 2 and walks back down to C by bar 4.",
+    "<b>The left hand uses three chords:</b> C, F and G. Play the low note first, then the chord. Most bars change chord halfway.",
+    "<b>Bars 5 to 8 are the same two-bar phrase played twice,</b> and bars 9 to 12 repeat the opening exactly.",
+    "<b>Count four steady beats in every bar.</b> The long notes at the end of each phrase last two beats."
+  ],
+  "fact": "Mozart wrote a set of twelve piano variations on this French tune, “Ah! vous dirai-je, maman”, K. 265. The same melody is also used for the Alphabet Song.",
+  "credits": "Melody: traditional, public domain. This simple two-hand arrangement was written for this site and is free to use. Sound is a synthesised piano made in your browser."
+}

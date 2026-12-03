@@ -1,0 +1,25 @@
+{
+  "id": "silent-night",
+  "title": "Silent Night",
+  "titleHtml": "Silent <em>Night</em>",
+  "composer": "Franz Xaver Gruber",
+  "eyebrow": "Franz Xaver Gruber · “Stille Nacht”, words by Joseph Mohr, 1818",
+  "tempo": "Gently",
+  "difficulty": 1,
+  "era": "Traditional",
+  "mood": "Calm",
+  "minutes": 2,
+  "defaultStyle": "orig",
+  "leftHandName": "Simple chords",
+  "repeatsOut": false,
+  "startTempo": 100,
+  "blurb": "A slow, gentle carol in three beats. The left hand rocks between just three chords: C, F and G7.",
+  "tips": [
+    "<b>Count three slow beats in each bar.</b> The pattern “long, short, quarter” in bar 1 comes back again and again.",
+    "<b>The chords change slowly,</b> usually every two bars. C, then G7 in bars 5 to 6, then F in bars 9 to 10.",
+    "<b>Bars 13 to 16 repeat bars 9 to 12.</b> Learn that part once.",
+    "<b>Bars 17 to 20 climb to the high E,</b> the top of the song. Then the tune steps gently down to C."
+  ],
+  "fact": "It was first sung on Christmas Eve 1818 in Oberndorf, Austria. Gruber sang, and Joseph Mohr, who wrote the words, played the guitar.",
+  "credits": "Melody by Franz Xaver Gruber (1818), public domain. This simple two-hand arrangement was written for this site and is free to use. Sound is a synthesised piano made in your browser."
+}
