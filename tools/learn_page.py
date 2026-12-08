@@ -39,7 +39,7 @@ open(f'{OUT}/site/assets/learn.css', 'w').write(learn_css)
 open(f'{OUT}/site/assets/learn.js', 'w').write(open(f'{LEARN_DIR}/learn.js').read())
 
 LEARN_DATA = json.dumps(dict(course=COURSE, songs=lite, feedback=ISSUES, feedbackText=FB_TELL), ensure_ascii=False, separators=(',', ':'))
-learn_html = page_head('Learn piano chords (beta) · Piano Chord Trainer',
+learn_html = page_head('Learn Piano Chords, Step by Step (beta) | PianoFlow',
                        'Short, playful lessons: learn C, G and F, then play real songs with them. No sign-up, works with a mouse, touch, your computer keys or a MIDI keyboard.',
                        'learn.html') + \
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">\n' + \

@@ -11,7 +11,7 @@ cards.sort(key=lambda c: (c['level'], c['minutes']))
 composers = sorted({c['short'] for c in cards}, key=lambda x: [c['short'] for c in cards].index(x))
 moods = ['Calm', 'Dreamy', 'Melancholy', 'Playful']
 
-index = page_head('Piano Chord Trainer', 'Learn famous classical piano pieces from their chords: falling notes, a chord for every bar and rolling sheet music. Free.') + '''<link rel="preconnect" href="https://fonts.googleapis.com">
+index = page_head('PianoFlow · Learn Piano Pieces From Their Chords', 'Learn 50+ famous piano pieces from their chords: a chord for every bar, falling notes, rolling sheet music and short lessons. Free, no sign-up.') + '''<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
 <script>try{if(localStorage.getItem('pct-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
 <style>
@@ -137,7 +137,7 @@ footer a { color: var(--cobalt); font-weight: 600; }
 <body>
 <div class="wrap">
   <header class="bar">
-    <a class="logo" href="./"><i aria-hidden="true"><b></b><b></b><b></b></i>Piano Chord Trainer</a>
+    <a class="logo" href="./"><i aria-hidden="true"><b></b><b></b><b></b></i>PianoFlow</a>
     <nav><a class="learn-pill" href="learn.html">Learn <span>beta</span></a><button class="themebtn" id="themeBtn" type="button" aria-label="Switch to dark mode">☾ Dark</button><a class="pill-link" href="#pieces">Pieces</a><a class="pill-link" href="#how">How it works</a><a class="pill-link" href="''' + ISSUES + '''" target="_blank" rel="noopener">Request a piece</a></nav>
   </header>
 

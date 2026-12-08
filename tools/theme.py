@@ -77,7 +77,7 @@ body = body.replace('<div class="top-row"><div class="eyebrow" id="songEyebrow">
     '<div class="eyebrow" id="songEyebrow"></div>', 1)
 assert '<header class="top">' in body
 body = body.replace('<header class="top">',
-    '<nav class="sitebar"><a class="logo" href="./"><i aria-hidden="true"><b></b><b></b><b></b></i>Piano Chord Trainer</a>'
+    '<nav class="sitebar"><a class="logo" href="./"><i aria-hidden="true"><b></b><b></b><b></b></i>PianoFlow</a>'
     '<span class="sitebar-r"><a class="learn-pill" href="learn.html">Learn <span>beta</span></a><button class="themebtn" id="themeBtn" type="button" aria-label="Switch to dark mode">☾ Dark</button><!--BACK--></span></nav>\n  <header class="top">', 1)
 assert '<div class="meta" id="songMeta"></div>' in body
 body = body.replace('<div class="meta" id="songMeta"></div>', '<div class="meta" id="songMeta"></div>\n    <div class="badges" id="songBadges"></div>', 1)

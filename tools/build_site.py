@@ -149,12 +149,12 @@ ISSUES = 'https://github.com/carloslam999/piano-chord-trainer/issues/new'
 FB_TELL, FB_SUGGEST, ROBOTS = 'Tell me on GitHub', 'Suggest it on GitHub', '<meta name="robots" content="noindex">\n'
 if PUBLIC:
     SITE = PUBLIC['site']
-    ISSUES = 'mailto:' + PUBLIC['email'] + '?subject=Piano%20Chord%20Trainer'
+    ISSUES = 'mailto:' + PUBLIC['email'] + '?subject=PianoFlow'
     FB_TELL, FB_SUGGEST, ROBOTS = 'Email me', 'Email me your pick', ''
 def share_tags(title, desc, path):
     if PUBLIC: path = path[:-5] if path.endswith('.html') else path
     return (f'<link rel="canonical" href="{SITE}{path}">\n<meta property="og:type" content="website">\n'
-            f'<meta property="og:site_name" content="Piano Chord Trainer">\n<meta property="og:title" content="{title}">\n'
+            f'<meta property="og:site_name" content="PianoFlow">\n<meta property="og:title" content="{title}">\n'
             f'<meta property="og:description" content="{desc}">\n<meta property="og:url" content="{SITE}{path}">\n'
             f'<meta property="og:image" content="{SITE}assets/preview.png">\n<meta property="og:image:width" content="1200">\n'
             f'<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n'
@@ -163,18 +163,32 @@ GOAT = '<script data-goatcounter="https://pianochord.goatcounter.com/count" asyn
 if PUBLIC:   # the public copy uses its own Cloudflare Web Analytics site (token from public.local.json), so the two sites share no counter
     tok = PUBLIC.get('cfBeaconToken')
     GOAT = (f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{tok}"}}\'></script>\n') if tok else ''
+ICONS = ('<link rel="icon" href="favicon.ico" sizes="48x48">\n<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">\n'
+         '<link rel="apple-touch-icon" href="apple-touch-icon.png">\n<link rel="manifest" href="site.webmanifest">\n')
+def site_name_data():   # tells Google the site is called PianoFlow (shown above the link in search results)
+    return ('<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'PianoFlow',
+            'alternateName': ['Piano Chord Trainer', 'pianoflow.cc'], 'url': SITE}) + '</script>\n')
 def page_head(title, desc, path=''):
-    return f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n<title>{title}</title>\n<meta name="description" content="{desc}">\n' + ROBOTS + f'' + share_tags(title, desc, path) + f'{FONTS}\n' + GOAT
+    return f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n<title>{title}</title>\n<meta name="description" content="{desc}">\n' + ROBOTS + ICONS + f'' + share_tags(title, desc, path) + (site_name_data() if path == '' else '') + f'{FONTS}\n' + GOAT
 
 os.makedirs(f'{OUT}/site/assets', exist_ok=True); os.makedirs(f'{OUT}/site/songs', exist_ok=True)
 import shutil, os
 if not os.path.exists(f'{OUT}/site/assets/preview.png'): shutil.copy(f'{SP}/../assets/preview.png', f'{OUT}/site/assets/preview.png')
+for f_ in os.listdir(f'{SP}/icons'):
+    shutil.copy(f'{SP}/icons/{f_}', f'{OUT}/site/' + (f_ if f_ in ('favicon.ico', 'apple-touch-icon.png') else 'assets/' + f_))
+open(f'{OUT}/site/site.webmanifest', 'w').write(json.dumps({'name': 'PianoFlow', 'short_name': 'PianoFlow', 'start_url': './', 'display': 'standalone',
+    'background_color': '#F5F6FB', 'theme_color': '#FFC83A', 'icons': [{'src': 'assets/icon-192.png', 'sizes': '192x192', 'type': 'image/png'},
+    {'src': 'assets/icon-512.png', 'sizes': '512x512', 'type': 'image/png'}]}, indent=1))
 open(f'{OUT}/site/assets/trainer.css', 'w').write(css.strip() + '\n')
 open(f'{OUT}/site/assets/trainer.js', 'w').write(js.strip() + '\n')
 BACK = '<a class="back" href="./">← All songs</a>'
 for s in SONGS:
     open(f"{OUT}/site/songs/{s['id']}.js", 'w').write(song_js(s))
-    html = page_head(f"{s['short']} · Piano Chord Trainer", s['desc'] + ' Falling notes, a chord for every bar and rolling sheet music.', s['file']) + '<link rel="stylesheet" href="assets/trainer.css">\n</head>\n<body>\n' + \
+    comp = s.get('composer') or ''
+    who = '' if comp in ('', 'Traditional') else ' – ' + comp.split()[-1]
+    by = '' if comp in ('', 'Traditional') else f' by {comp}'
+    html = page_head(f"{s['short']} Piano Chords{who} | PianoFlow",
+                     f"Learn {s['title']}{by} on piano from its chords: a chord for every bar, falling notes and rolling sheet music you can slow down and loop. Free, no sign-up.", s['file']) + '<link rel="stylesheet" href="assets/trainer.css">\n</head>\n<body>\n' + \
         body.replace('<!--BACK-->', BACK) + f"\n<script src=\"songs/{s['id']}.js\"></script>\n<script src=\"assets/trainer.js\"></script>\n</body>\n</html>\n"
     open(f"{OUT}/site/{s['file']}", 'w').write(html)
     # single-file version (for the claude.ai artifact): everything inline, no link back to a library
